@@ -655,17 +655,20 @@ body.vmodal-open{overflow:hidden}
 .modal-box .eyebrow{color:var(--gold-600)}
 .modal-box h3{margin-top:16px;font-size:1.375rem;font-weight:700;letter-spacing:-.03em;line-height:1.4}
 .modal-box .sub{margin-top:10px;font-size:.875rem;color:var(--muted);line-height:1.8}
-.summary{margin-top:22px;border-top:1px solid var(--line)}
+.summary{order:2;margin-top:22px;border-top:1px solid var(--line)}
 .summary div{display:grid;grid-template-columns:88px 1fr;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.875rem}
 .summary dt{color:var(--muted);font-size:.8125rem}
 .summary dd{margin:0;font-weight:500;color:var(--ink);word-break:break-all}
-.modal-actions{display:grid;gap:10px;margin-top:26px}
+/* 결과 모달: 본문이 길어도 주요 버튼이 먼저 보이도록 순서를 올린다 */
+.result{display:flex;flex-direction:column}
+.result[hidden]{display:none}
+.modal-actions{order:1;display:grid;gap:10px;margin-top:24px}
 .modal-close{
   position:absolute;top:14px;right:14px;width:38px;height:38px;display:grid;place-items:center;
   color:var(--muted);font-size:1.25rem;line-height:1;border-radius:50%;
 }
 .modal-close:hover{background:var(--bone);color:var(--ink)}
-.modal-note{margin-top:16px;font-size:.75rem;color:var(--muted);line-height:1.7}
+.modal-note{order:3;margin-top:16px;font-size:.75rem;color:var(--muted);line-height:1.7}
 
 /* ---------- reveal ---------- */
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
@@ -754,11 +757,6 @@ body.vmodal-open{overflow:hidden}
   .pill-opt span{font-size:.75rem;padding:11px 4px}
   .form-card{padding:22px 18px}
   .modal-box{padding:26px 20px}
-  /* 본문이 길어도 주요 버튼이 먼저 보이도록 */
-  #resultOk:not([hidden]),#resultFail:not([hidden]){display:flex;flex-direction:column}
-  .modal-actions{order:1;margin-top:20px}
-  .summary{order:2;margin-top:18px}
-  .modal-note{order:3;margin-top:14px}
   .summary div{grid-template-columns:76px 1fr;gap:10px}
   .footer-top{grid-template-columns:1fr;gap:28px}
   .footer-bottom{flex-direction:column;align-items:flex-start;gap:12px}
