@@ -754,6 +754,11 @@ body.vmodal-open{overflow:hidden}
   .pill-opt span{font-size:.75rem;padding:11px 4px}
   .form-card{padding:22px 18px}
   .modal-box{padding:26px 20px}
+  /* 본문이 길어도 주요 버튼이 먼저 보이도록 */
+  #resultOk:not([hidden]),#resultFail:not([hidden]){display:flex;flex-direction:column}
+  .modal-actions{order:1;margin-top:20px}
+  .summary{order:2;margin-top:18px}
+  .modal-note{order:3;margin-top:14px}
   .summary div{grid-template-columns:76px 1fr;gap:10px}
   .footer-top{grid-template-columns:1fr;gap:28px}
   .footer-bottom{flex-direction:column;align-items:flex-start;gap:12px}
