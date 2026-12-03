@@ -1,0 +1,1963 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>(주)명품고속관광 | 크루즈·인바운드 행사 전세버스 전문</title>
+<meta name="description" content="(주)명품고속관광 — 부산 크루즈터미널 행사 차량 배차, 인바운드 투어·MICE 행사 전세, 45인승 대형·우등 버스. 공항·역·터미널 픽업부터 영남권 투어까지 정복 착용 전담 승무원과 실시간 차량 관제로 안전하게 운행합니다.">
+<meta name="theme-color" content="#08182b">
+<meta property="og:title" content="(주)명품고속관광 | 크루즈·인바운드 행사 전세버스 전문">
+<meta property="og:description" content="부산 크루즈터미널 대규모 동시 배차 · 인바운드 픽업·투어 · MICE 행사 · 터미널 출입 행정 대응">
+<meta property="og:image" content="assets/hero-desktop.jpg">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="assets/fonts/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{
+  font-family:"Pretendard";
+  src:url("assets/fonts/PretendardVariable.woff2") format("woff2-variations");
+  font-weight:45 920;
+  font-style:normal;
+  font-display:swap;
+}
+:root{
+  --navy-950:#050f1d;
+  --navy-900:#08182b;
+  --navy-800:#0d2340;
+  --navy-700:#123055;
+  --gold-600:#8f6a2c;
+  --gold-500:#c6a15b;
+  --gold-400:#d8bb84;
+  --gold-200:#efe1c4;
+  --paper:#ffffff;
+  --bone:#f7f5f0;
+  --ink:#15212f;
+  --muted:#5f6b7a;
+  --line:#e4e0d7;
+  --shadow:0 24px 60px -30px rgba(8,24,43,.35);
+  --serif:"Noto Serif KR",serif;
+  --sans:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --wrap:1200px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);
+  font-size:16px;line-height:1.75;letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased;word-break:keep-all;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+h1,h2,h3,h4,p{margin:0}
+figure,dl,dd{margin:0}
+ul{margin:0}
+:focus-visible{outline:2px solid var(--gold-500);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy-900);color:#fff;padding:14px 20px;z-index:999}
+.skip:focus{left:16px;top:16px}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;
+  font-size:.6875rem;font-weight:600;letter-spacing:.34em;text-transform:uppercase;
+  color:var(--gold-600);
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--gold-500)}
+.eyebrow--light{color:var(--gold-400)}
+.section{padding:clamp(72px,9vw,132px) 0;position:relative}
+.section--bone{background:var(--bone)}
+.section--navy{background:var(--navy-900);color:#e9eef5}
+.section-head{max-width:760px}
+.section-head h2{
+  margin-top:22px;font-size:clamp(1.75rem,3.4vw,2.75rem);line-height:1.28;
+  letter-spacing:-.035em;font-weight:700;color:var(--ink);
+}
+.section--navy .section-head h2{color:#fff}
+.section-head p{margin-top:18px;color:var(--muted);font-size:1.0125rem;line-height:1.85}
+.section--navy .section-head p{color:rgba(233,238,245,.72)}
+.gold-line{width:100%;height:1px;background:linear-gradient(90deg,var(--gold-500),rgba(198,161,91,0))}
+
+/* ---------- header ---------- */
+.site-header{
+  position:fixed;inset:0 0 auto 0;z-index:100;
+  transition:background .45s var(--ease),box-shadow .45s var(--ease),padding .45s var(--ease);
+  padding:18px 0;
+}
+.site-header.is-solid{
+  background:rgba(6,17,31,.94);backdrop-filter:blur(14px) saturate(130%);
+  box-shadow:0 1px 0 rgba(198,161,91,.22),0 18px 40px -32px rgba(0,0,0,.8);
+  padding:10px 0;
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:28px}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand-mark{
+  width:54px;height:56px;flex:0 0 auto;background:transparent;
+  display:grid;place-items:center;
+  filter:drop-shadow(0 6px 16px rgba(0,0,0,.5));
+  transition:width .45s var(--ease),height .45s var(--ease);
+}
+.brand-mark img{width:100%;height:100%;object-fit:contain}
+.site-header.is-solid .brand-mark{width:44px;height:46px}
+.brand-text{display:flex;flex-direction:column;gap:3px;color:#fff}
+.brand-name{font-size:1.0625rem;font-weight:700;letter-spacing:.25em;line-height:1.2}
+.brand-en{font-size:.5625rem;letter-spacing:.092em;color:var(--gold-400);font-weight:500}
+.site-header.is-solid .brand-en{color:var(--gold-400)}
+.nav{display:flex;align-items:center;gap:38px}
+.nav a{
+  position:relative;font-size:.9375rem;font-weight:500;color:rgba(255,255,255,.86);
+  padding:6px 0;transition:color .3s;
+}
+.nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--gold-400);
+  transition:width .35s var(--ease);
+}
+.nav a:hover,.nav a.is-active{color:#fff}
+.nav a:hover::after,.nav a.is-active::after{width:100%}
+.header-cta{
+  display:inline-flex;align-items:center;gap:10px;
+  border:1px solid rgba(198,161,91,.55);color:var(--gold-200);
+  padding:11px 20px;border-radius:2px;font-size:.875rem;font-weight:600;letter-spacing:.02em;
+  transition:background .3s,color .3s,border-color .3s;white-space:nowrap;
+}
+.header-cta:hover{background:var(--gold-500);border-color:var(--gold-500);color:#14212f}
+.header-cta svg{width:15px;height:15px}
+.nav-toggle{display:none;width:44px;height:44px;position:relative;z-index:110}
+.nav-toggle span{
+  position:absolute;left:11px;right:11px;height:1.5px;background:#fff;
+  transition:transform .35s var(--ease),opacity .25s;
+}
+.nav-toggle span:nth-child(1){top:16px}
+.nav-toggle span:nth-child(2){top:22px}
+.nav-toggle span:nth-child(3){top:28px}
+body.menu-open .nav-toggle span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+body.menu-open .nav-toggle span:nth-child(2){opacity:0}
+body.menu-open .nav-toggle span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:clamp(660px,100svh,980px);display:flex;align-items:flex-end;overflow:hidden;background:var(--navy-950)}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 60%;filter:brightness(1.14) contrast(1.02) saturate(1.04);transform:scale(1.04);animation:heroZoom 18s var(--ease) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-media::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(90deg,rgba(5,15,29,.95) 0%,rgba(5,15,29,.86) 34%,rgba(5,15,29,.55) 62%,rgba(5,15,29,.42) 100%),
+    linear-gradient(180deg,rgba(5,15,29,.78) 0%,rgba(5,15,29,.1) 30%,rgba(5,15,29,.2) 62%,rgba(5,15,29,.8) 100%);
+}
+.hero-inner{position:relative;z-index:2;width:100%;padding:150px 0 58px}
+.hero-copy{max-width:760px;color:#fff}
+.hero-copy .eyebrow{color:var(--gold-400);opacity:0;animation:rise .9s var(--ease) .15s forwards}
+.hero-copy .eyebrow::before{background:var(--gold-500)}
+.hero h1{
+  margin-top:26px;font-size:clamp(2.1rem,5.2vw,4.15rem);line-height:1.22;letter-spacing:-.045em;
+  font-weight:700;text-wrap:balance;
+  opacity:0;animation:rise 1s var(--ease) .25s forwards;
+}
+.hero h1 .h1-kicker{
+  display:block;margin-bottom:.22em;font-size:max(.95rem,.4em);font-weight:600;line-height:1.3;
+  letter-spacing:.06em;color:rgba(233,238,245,.9);
+}
+.hero h1 .accent{
+  display:inline-block;
+  background:linear-gradient(100deg,var(--gold-200) 0%,var(--gold-400) 42%,var(--gold-600) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-lead{
+  margin-top:26px;max-width:600px;font-size:clamp(.9375rem,1.5vw,1.0625rem);line-height:1.9;
+  color:rgba(233,238,245,.82);opacity:0;animation:rise 1s var(--ease) .4s forwards;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px;opacity:0;animation:rise 1s var(--ease) .55s forwards}
+.hero-trust{display:flex;flex-wrap:wrap;align-items:center;margin-top:26px;font-size:.8125rem;color:rgba(233,238,245,.74);opacity:0;animation:rise 1s var(--ease) .62s forwards}
+.hero-trust span{display:flex;align-items:center}
+.hero-trust span+span::before{content:"";width:1px;height:10px;background:rgba(198,161,91,.55);margin:0 14px}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:16px 30px;border-radius:2px;font-size:.9375rem;font-weight:600;letter-spacing:.01em;
+  transition:transform .35s var(--ease),background .35s,color .35s,border-color .35s,box-shadow .35s;
+}
+.btn svg{width:16px;height:16px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn--gold{
+  background:linear-gradient(120deg,var(--gold-400),var(--gold-500) 55%,#ab8542);
+  color:#182533;box-shadow:0 18px 40px -22px rgba(198,161,91,.9);
+}
+.btn--gold:hover{transform:translateY(-2px);box-shadow:0 26px 46px -22px rgba(198,161,91,1)}
+.btn--ghost{border:1px solid rgba(255,255,255,.42);color:#fff}
+.btn--ghost:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.75);transform:translateY(-2px)}
+.btn--navy{background:var(--navy-800);color:#fff}
+.btn--navy:hover{background:var(--navy-700);transform:translateY(-2px)}
+.btn--line{border:1px solid rgba(21,33,47,.2);color:var(--ink)}
+.btn--line:hover{border-color:var(--navy-800);background:rgba(21,33,47,.04)}
+.hero-facts{
+  position:relative;z-index:2;margin-top:clamp(46px,6vw,74px);
+  display:grid;grid-template-columns:repeat(4,1fr);
+  border-top:1px solid rgba(255,255,255,.18);
+  opacity:0;animation:rise 1s var(--ease) .7s forwards;
+}
+.hero-facts div{padding:26px 26px 0 0;position:relative}
+.hero-facts div+div{padding-left:26px;border-left:1px solid rgba(255,255,255,.14)}
+.hero-facts dt{font-size:.625rem;letter-spacing:.28em;color:var(--gold-400);font-weight:600}
+.hero-facts dd{margin:8px 0 0;font-size:.9375rem;font-weight:500;color:rgba(255,255,255,.92);line-height:1.5}
+.map-shot{position:relative;display:block;overflow:hidden;height:100%;min-height:420px;background:#ecebe6}
+.map-shot img{width:100%;height:100%;object-fit:cover;filter:saturate(.62) contrast(1.02) brightness(1.03);transition:transform 1s var(--ease)}
+.map-shot:hover img{transform:scale(1.03)}
+.map-pin{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);
+  display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none;
+}
+.map-pin span{
+  background:var(--navy-900);color:#fff;font-size:.6875rem;letter-spacing:.02em;font-weight:600;
+  padding:7px 12px;white-space:nowrap;box-shadow:0 12px 26px -14px rgba(0,0,0,.7);
+  border-bottom:1px solid var(--gold-500);
+}
+.map-pin i{width:2px;height:18px;background:var(--gold-500)}
+.map-credit{
+  position:absolute;right:8px;bottom:6px;font-size:.5625rem;color:#4a5461;
+  background:rgba(255,255,255,.72);padding:2px 6px;letter-spacing:.02em;
+}
+.map-open{
+  position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;
+  background:#fff;color:var(--navy-800);font-size:.75rem;font-weight:600;padding:10px 16px;
+  box-shadow:0 14px 30px -18px rgba(0,0,0,.6);transition:background .3s,color .3s;
+}
+.map-open:hover{background:var(--navy-900);color:#fff}
+.map-open svg{width:13px;height:13px}
+
+/* ---------- about ---------- */
+.about-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(40px,6vw,84px);align-items:center}
+.about-figure{position:relative}
+.about-figure .frame{position:relative;padding:14px;border:1px solid rgba(198,161,91,.42)}
+.about-figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.1}
+.about-figure .frame::before,.about-figure .frame::after{
+  content:"";position:absolute;width:22px;height:22px;border:1px solid var(--gold-500);
+}
+.about-figure .frame::before{top:-1px;left:-1px;border-right:0;border-bottom:0}
+.about-figure .frame::after{bottom:-1px;right:-1px;border-left:0;border-top:0}
+.about-figure figcaption{
+  margin-top:16px;display:flex;align-items:center;gap:10px;
+  font-size:.8125rem;color:var(--muted);
+}
+.about-figure figcaption::before{content:"";width:16px;height:1px;background:var(--gold-500)}
+.pillars{display:grid;gap:0;margin-top:38px}
+.about-facts{margin-top:clamp(46px,5vw,64px);display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-facts div{padding:22px 24px 22px 0}
+.about-facts div+div{padding-left:24px;border-left:1px solid var(--line)}
+.about-facts dt{font-size:.625rem;letter-spacing:.22em;color:var(--gold-600);font-weight:600}
+.about-facts dd{margin:8px 0 0;font-size:.875rem;color:var(--ink);line-height:1.6}
+.pillar{display:grid;grid-template-columns:auto 1fr;gap:22px;padding:24px 0;border-top:1px solid var(--line)}
+.pillar:last-child{border-bottom:1px solid var(--line)}
+.pillar dt{font-size:.75rem;font-weight:700;letter-spacing:.2em;color:var(--gold-600);padding-top:4px;min-width:64px}
+.pillar h3{font-size:1.0625rem;font-weight:700;letter-spacing:-.02em}
+.pillar p{margin-top:6px;color:var(--muted);font-size:.9375rem;line-height:1.8}
+
+/* ---------- cruise ---------- */
+.cruise{overflow:hidden}
+.cruise::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(120% 80% at 85% 0%,rgba(18,48,85,.75),rgba(8,24,43,0) 62%);
+  pointer-events:none;
+}
+.cruise-top{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,5vw,72px);align-items:center}
+.cruise-figure{position:relative}
+.cruise-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(1.02)}
+.cruise-figure::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(200deg,rgba(8,24,43,0) 45%,rgba(8,24,43,.75));
+  pointer-events:none;
+}
+.cruise-figure .cap{
+  position:absolute;left:24px;bottom:20px;z-index:2;
+  font-size:.75rem;letter-spacing:.06em;color:rgba(255,255,255,.86);
+}
+.cruise-list{position:relative;margin-top:clamp(46px,6vw,72px);display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(198,161,91,.22)}
+.cruise-item{background:var(--navy-900);padding:34px 28px 38px;transition:background .4s var(--ease)}
+.cruise-item:hover{background:#0b1f38}
+.cruise-item .no{font-size:.6875rem;letter-spacing:.24em;color:var(--gold-500);font-weight:600}
+.cruise-item h3{margin-top:16px;font-size:1.0625rem;font-weight:700;color:#fff;letter-spacing:-.02em;line-height:1.45}
+.cruise-item p{margin-top:10px;font-size:.875rem;line-height:1.8;color:rgba(233,238,245,.66)}
+.process{position:relative;margin-top:clamp(46px,5vw,66px);display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.step{position:relative;padding-top:22px;border-top:1px solid rgba(255,255,255,.16)}
+.step span{font-size:.6875rem;letter-spacing:.24em;color:var(--gold-500);font-weight:600}
+.step h4{margin-top:10px;font-size:.9375rem;font-weight:600;color:#fff}
+.step::after{
+  content:"";position:absolute;top:0;left:0;width:0;height:1px;background:var(--gold-500);
+  transition:width .6s var(--ease);
+}
+.step:hover::after{width:100%}
+.cruise-cta{position:relative;margin-top:clamp(44px,5vw,60px);display:flex;flex-wrap:wrap;align-items:center;gap:24px}
+.cruise-cta .tel{display:flex;flex-direction:column;gap:2px}
+.cruise-cta .tel small{font-size:.6875rem;letter-spacing:.22em;color:var(--gold-400)}
+.cruise-cta .tel strong{font-size:1.375rem;font-weight:700;letter-spacing:.01em;color:#fff}
+.cruise-cta .tel strong a:hover{color:var(--gold-200)}
+
+/* ---------- inbound ---------- */
+.inbound{overflow:hidden}
+.inbound::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(80% 60% at 100% 0%,rgba(198,161,91,.10),rgba(198,161,91,0) 62%);
+}
+.gateway{position:relative;margin-top:clamp(40px,5vw,60px);display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.gate{position:relative;padding:26px 26px 6px 0}
+.gate+.gate{padding-left:26px;border-left:1px solid var(--line)}
+.gate .no{font-size:.6875rem;letter-spacing:.24em;color:var(--gold-500);font-weight:600}
+.gate h3{margin-top:14px;font-size:1.0625rem;font-weight:700;letter-spacing:-.025em;line-height:1.4}
+.gate .en{display:block;margin-top:6px;font-size:.5625rem;letter-spacing:.18em;color:var(--gold-600);font-weight:600}
+.gate p{margin-top:10px;font-size:.875rem;color:var(--muted);line-height:1.8}
+.inbound-body{position:relative;margin-top:clamp(44px,5.4vw,68px);display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(26px,3.2vw,44px);align-items:start}
+.sub-label{font-size:.6875rem;letter-spacing:.28em;color:var(--gold-600);font-weight:600}
+.course-list{display:grid;gap:14px;margin-top:18px}
+.course{
+  padding:22px 24px 24px;background:#fff;border:1px solid var(--line);
+  transition:border-color .35s,box-shadow .45s var(--ease),transform .45s var(--ease);
+}
+.course:hover{border-color:rgba(198,161,91,.55);transform:translateY(-2px);box-shadow:0 22px 44px -34px rgba(8,24,43,.55)}
+.course-head{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.course-head .region{font-size:.625rem;letter-spacing:.24em;color:var(--gold-600);font-weight:600}
+.course-head .period{font-size:.6875rem;color:var(--muted);border:1px solid var(--line);padding:4px 10px;white-space:nowrap}
+.course h3{margin-top:10px;font-size:1.0625rem;font-weight:700;letter-spacing:-.025em;line-height:1.45}
+.course ul{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
+.course li{font-size:.8125rem;color:var(--navy-700);background:rgba(18,48,85,.055);padding:5px 11px;line-height:1.5}
+.course-note{margin-top:2px;font-size:.8125rem;color:var(--muted);line-height:1.75}
+.support{position:relative;overflow:hidden;background:var(--navy-900);color:#e9eef5;padding:clamp(26px,3vw,38px)}
+.support::after{
+  content:"";position:absolute;right:-70px;top:-70px;width:210px;height:210px;border-radius:50%;
+  background:radial-gradient(circle,rgba(198,161,91,.24),rgba(198,161,91,0) 70%);pointer-events:none;
+}
+.support .eyebrow{color:var(--gold-400)}
+.support h3{position:relative;margin-top:16px;font-size:clamp(1.125rem,1.6vw,1.375rem);font-weight:700;color:#fff;letter-spacing:-.03em;line-height:1.45}
+.support ul{position:relative;list-style:none;margin:22px 0 0;padding:0}
+.support li{display:grid;grid-template-columns:26px 1fr;gap:12px;padding:14px 0;border-top:1px solid rgba(255,255,255,.12);font-size:.875rem;line-height:1.7;color:rgba(233,238,245,.7)}
+.support li b{color:var(--gold-400);font-size:.6875rem;letter-spacing:.1em;font-weight:600;padding-top:2px}
+.support li strong{display:block;color:#fff;font-weight:600;margin-bottom:3px;letter-spacing:-.01em}
+.support .note{position:relative;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);font-size:.8125rem;color:rgba(233,238,245,.55);line-height:1.7}
+.mice{position:relative;margin-top:clamp(40px,5vw,60px);display:grid;grid-template-columns:1fr 1.08fr;background:var(--navy-950);color:#e9eef5;overflow:hidden}
+.mice-media{position:relative}
+.mice-media img{width:100%;height:100%;min-height:300px;object-fit:cover;object-position:center 38%;filter:saturate(1.04)}
+.mice-media::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(5,15,29,.1) 0%,rgba(5,15,29,0) 45%,rgba(5,15,29,.45) 100%)}
+.mice-body{position:relative;padding:clamp(28px,3.6vw,46px)}
+.mice-body h3{margin-top:16px;font-size:clamp(1.25rem,2vw,1.625rem);font-weight:700;color:#fff;letter-spacing:-.03em;line-height:1.4}
+.mice-body p{margin-top:14px;font-size:.9375rem;line-height:1.85;color:rgba(233,238,245,.72)}
+.mice-facts{margin-top:24px;border-top:1px solid rgba(255,255,255,.14)}
+.mice-facts div{display:grid;grid-template-columns:88px 1fr;gap:14px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:.875rem;align-items:baseline}
+.mice-facts dt{font-size:.625rem;letter-spacing:.18em;color:var(--gold-400);font-weight:600}
+.mice-facts dd{margin:0;color:rgba(233,238,245,.8)}
+.mice-actions{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+.mice-actions .btn{padding:14px 26px;font-size:.875rem}
+.jump-link{
+  display:inline-flex;align-items:center;gap:10px;margin-top:clamp(28px,3.4vw,38px);
+  font-size:.875rem;font-weight:600;color:var(--gold-200);
+  border-bottom:1px solid rgba(198,161,91,.45);padding-bottom:6px;
+  transition:color .3s,border-color .3s;
+}
+.jump-link:hover{color:#fff;border-color:var(--gold-400)}
+.jump-link svg{width:14px;height:14px;transition:transform .35s var(--ease)}
+.jump-link:hover svg{transform:translateX(4px)}
+.inbound-band{position:relative;margin-top:clamp(34px,4.2vw,54px);overflow:hidden;background:var(--navy-900)}
+.inbound-band img{width:100%;aspect-ratio:2.3;object-fit:cover;object-position:center 54%}
+.inbound-band figcaption{
+  position:absolute;inset:auto 0 0 0;padding:clamp(18px,3vw,30px);color:#fff;font-size:.8125rem;line-height:1.6;
+  background:linear-gradient(0deg,rgba(5,15,29,.7),rgba(5,15,29,0));
+}
+.inbound-band figcaption em{display:block;font-style:normal;font-size:.625rem;letter-spacing:.24em;color:var(--gold-200);margin-bottom:6px}
+
+/* ---------- safety ---------- */
+.safety-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(36px,6vw,80px);align-items:center}
+.safety-figure{position:relative}
+.safety-figure img{width:100%;aspect-ratio:4/3.2;object-fit:cover;object-position:center 42%}
+.safety-badge{
+  position:absolute;left:-18px;bottom:-24px;background:var(--navy-900);color:#fff;
+  padding:20px 24px;max-width:230px;box-shadow:var(--shadow);
+  border-left:2px solid var(--gold-500);
+}
+.safety-badge strong{display:block;font-size:.8125rem;letter-spacing:.18em;color:var(--gold-400)}
+.safety-badge p{margin-top:8px;font-size:.8125rem;line-height:1.7;color:rgba(233,238,245,.75)}
+.safety-points{display:grid;gap:26px;margin-top:34px}
+.safety-point{display:grid;grid-template-columns:44px 1fr;gap:18px}
+.safety-point .ic{
+  width:44px;height:44px;display:grid;place-items:center;border-radius:50%;
+  background:rgba(198,161,91,.12);color:var(--gold-600);
+}
+.safety-point .ic svg{width:20px;height:20px}
+.safety-point h3{font-size:1rem;font-weight:700;letter-spacing:-.02em}
+.safety-point p{margin-top:4px;font-size:.9375rem;color:var(--muted);line-height:1.8}
+
+/* ---------- charter ---------- */
+.charter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:clamp(36px,4vw,54px)}
+.charter-card{
+  position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);
+  padding:32px 30px 26px;transition:border-color .35s var(--ease),transform .45s var(--ease),box-shadow .45s var(--ease);
+}
+.charter-card:hover{border-color:rgba(18,48,85,.28);transform:translateY(-3px);box-shadow:0 18px 40px -28px rgba(8,24,43,.45)}
+.charter-card .no{font-size:.6875rem;letter-spacing:.22em;color:var(--gold-600);font-weight:600}
+.charter-card h3{margin-top:14px;font-size:1.125rem;font-weight:700;letter-spacing:-.03em;line-height:1.45}
+.charter-card p{margin-top:12px;font-size:.875rem;color:var(--muted);line-height:1.85}
+.charter-card .charter-link{
+  margin-top:auto;padding-top:20px;font-size:.8125rem;font-weight:600;color:var(--navy-800);
+  display:inline-flex;align-items:center;gap:6px;
+}
+.charter-card .charter-link svg{width:14px;height:14px;transition:transform .35s var(--ease)}
+.charter-card:hover .charter-link svg{transform:translateX(4px)}
+@media (max-width:860px){.charter-grid{grid-template-columns:1fr}}
+
+/* ---------- fleet ---------- */
+.fleet-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:clamp(42px,5vw,62px)}
+.vehicle{
+  position:relative;background:#fff;border:1px solid var(--line);padding:0 30px 32px;
+  display:flex;flex-direction:column;
+  transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .45s;
+  overflow:hidden;
+}
+.vehicle-media{margin:0 -30px 26px;overflow:hidden;background:var(--navy-900)}
+.vehicle-media img{width:100%;aspect-ratio:4/5;object-fit:contain;object-position:center;transition:transform .9s var(--ease)}
+.vehicle:hover .vehicle-media img{transform:scale(1.02)}
+.vehicle-media--tall img{object-position:center}
+.vehicle-media--seats img{object-position:center}
+.vehicle::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:2px;
+  background:linear-gradient(90deg,var(--gold-500),rgba(198,161,91,0));
+  transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease);
+}
+.vehicle:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(198,161,91,.5)}
+.vehicle:hover::before{transform:scaleX(1)}
+.vehicle .tag{
+  display:inline-block;font-size:.625rem;letter-spacing:.2em;font-weight:600;
+  color:var(--gold-600);border:1px solid rgba(198,161,91,.5);padding:4px 10px;
+}
+.vehicle h3{margin-top:20px;font-size:1.1875rem;font-weight:700;letter-spacing:-.03em}
+.vehicle p{margin-top:10px;font-size:.9375rem;color:var(--muted);line-height:1.8;min-height:3.4em}
+.vehicle .tag{margin-top:2px}
+.vehicle .spec{margin-top:auto;padding-top:16px;border-top:1px solid var(--line);font-size:.8125rem;color:var(--navy-700);display:flex;align-items:center;gap:8px}
+.vehicle .spec svg{width:14px;height:14px;color:var(--gold-600);flex:0 0 auto}
+.vehicle{cursor:pointer}
+.vehicle-hit{position:absolute;inset:0;z-index:2;border:0;background:transparent;cursor:pointer;padding:0}
+.vehicle-hit:focus-visible{outline:2px solid var(--gold-500);outline-offset:3px}
+.vehicle-more{
+  display:inline-flex;align-items:center;gap:6px;margin-top:16px;
+  font-size:.75rem;font-weight:600;letter-spacing:.06em;color:var(--gold-600);
+}
+.vehicle-more svg{width:13px;height:13px;transition:transform .35s var(--ease)}
+.vehicle:hover .vehicle-more{color:var(--gold-500)}
+.vehicle:hover .vehicle-more svg{transform:translateX(4px)}
+.usecases{margin-top:clamp(48px,5vw,64px)}
+.vehicle-detail{
+  margin-top:clamp(44px,5vw,66px);padding-top:clamp(34px,4vw,54px);border-top:1px solid var(--line);
+  display:grid;gap:clamp(46px,6vw,76px);
+}
+.vd-item{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(28px,4vw,56px);align-items:center}
+.vd-item--reverse .vd-text{order:2}
+.vehicle-detail h3{margin-top:18px;font-size:clamp(1.375rem,2.2vw,1.875rem);font-weight:700;letter-spacing:-.035em;line-height:1.35}
+.vehicle-detail .lead{margin-top:14px;color:var(--muted);font-size:.9375rem;line-height:1.85}
+.vd-specs{margin-top:24px;border-top:1px solid var(--line)}
+.vd-specs div{display:grid;grid-template-columns:76px 1fr;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.875rem;align-items:baseline}
+.vd-specs dt{font-size:.625rem;letter-spacing:.18em;color:var(--gold-600);font-weight:600}
+.vd-specs dd{margin:0;color:var(--navy-700)}
+.vd-photos{display:grid;gap:14px}
+.vd-main img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 56%}
+.vd-main--tall img{aspect-ratio:4/5;object-fit:contain;object-position:center;background:#eef0f2}
+.vd-row{display:grid;grid-template-columns:1fr .92fr;gap:18px;align-items:center}
+.vd-front{background:#eef0f2}
+.vd-front img{display:block;width:100%;aspect-ratio:4/5;object-fit:contain;object-position:center}
+.vd-cap{font-size:.8125rem;color:var(--navy-800);font-weight:600;line-height:1.6}
+.vd-cap span{display:block;margin-top:5px;font-size:.75rem;color:var(--muted);font-weight:500;line-height:1.6}
+.usecases h3{font-size:.6875rem;letter-spacing:.28em;color:var(--gold-600);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.chips span{
+  border:1px solid var(--line);background:#fff;padding:12px 20px;border-radius:999px;
+  font-size:.875rem;color:var(--ink);transition:border-color .3s,color .3s,background .3s;
+}
+.chips span:hover{border-color:var(--navy-800);background:#fff}
+.notice{
+  margin-top:34px;padding:22px 26px;background:rgba(18,48,85,.05);border-left:2px solid var(--gold-500);
+  font-size:.875rem;color:var(--muted);line-height:1.8;
+}
+
+/* ---------- gallery ---------- */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:clamp(40px,5vw,58px)}
+.shot{position:relative;overflow:hidden;background:var(--navy-800)}
+.shot img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 58%;transform:scale(1.06);filter:contrast(1.04) saturate(1.06);transition:transform .9s var(--ease),filter .5s}
+.shot:hover img{transform:scale(1.13);filter:contrast(1.06) saturate(1.12)}
+.shot--briefing img{object-position:center 78%}
+.shot figcaption{
+  position:absolute;inset:auto 0 0 0;padding:40px 22px 20px;
+  background:linear-gradient(180deg,rgba(5,15,29,0),rgba(5,15,29,.82));
+  color:#fff;font-size:.8125rem;line-height:1.6;
+}
+.shot figcaption em{display:block;font-style:normal;font-size:.625rem;letter-spacing:.24em;color:var(--gold-400);margin-bottom:6px}
+
+/* ---------- quote ---------- */
+.quote-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,4vw,54px);align-items:start;margin-top:clamp(40px,5vw,58px)}
+.form-card{background:#fff;border:1px solid var(--line);padding:clamp(26px,3.4vw,46px);box-shadow:0 30px 70px -50px rgba(8,24,43,.5)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{margin-bottom:20px}
+.field label{display:block;font-size:.8125rem;font-weight:600;color:var(--navy-800);margin-bottom:8px;letter-spacing:.01em}
+.field label .req{color:var(--gold-600);margin-left:2px}
+.field input,.field select,.field textarea{
+  width:100%;border:1px solid var(--line);background:#fcfcfa;color:var(--ink);
+  padding:14px 16px;font-size:.9375rem;border-radius:2px;font-family:inherit;
+  transition:border-color .3s,background .3s,box-shadow .3s;
+}
+.field input::placeholder,.field textarea::placeholder{color:#949ca7}
+.field input:hover,.field select:hover,.field textarea:hover{border-color:#cfc8ba}
+.field input:focus,.field select:focus,.field textarea:focus{
+  outline:none;border-color:var(--gold-500);background:#fff;box-shadow:0 0 0 3px rgba(198,161,91,.14);
+}
+.field textarea{resize:vertical;min-height:96px;line-height:1.7}
+.field select{
+  appearance:none;-webkit-appearance:none;
+  background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235f6b7a' stroke-width='1.6'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;background-size:16px;padding-right:40px;
+}
+.pills{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.pill-opt{position:relative;display:block}
+.pill-opt input{position:absolute;opacity:0;width:0;height:0}
+.pill-opt span{
+  display:flex;align-items:center;justify-content:center;text-align:center;
+  padding:14px 10px;border:1px solid var(--line);background:#fcfcfa;border-radius:2px;
+  font-size:.875rem;font-weight:500;color:var(--muted);cursor:pointer;
+  transition:all .3s var(--ease);line-height:1.4;
+}
+.pill-opt input:checked + span{border-color:var(--navy-800);background:var(--navy-900);color:#fff}
+.pill-opt input:focus-visible + span{outline:2px solid var(--gold-500);outline-offset:2px}
+.pill-opt span:hover{border-color:var(--navy-700)}
+.form-note{font-size:.8125rem;color:var(--muted);line-height:1.75;margin-top:4px}
+.form-submit{width:100%;margin-top:8px;padding:18px 30px;font-size:1rem}
+.error{display:none;margin-top:6px;font-size:.75rem;color:#b4442f}
+.field.invalid input,.field.invalid select{border-color:#c9604a;background:#fff8f6}
+.field.invalid .error{display:block}
+.contact-card{background:var(--navy-900);color:#fff;padding:clamp(28px,3.4vw,42px);position:relative;overflow:hidden}
+.contact-card::after{
+  content:"";position:absolute;right:-70px;top:-70px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(198,161,91,.22),rgba(198,161,91,0) 68%);
+}
+.contact-card .eyebrow{color:var(--gold-400)}
+.contact-card h3{margin-top:20px;font-size:1.5rem;line-height:1.4;letter-spacing:-.03em;font-weight:700}
+.contact-tel{display:block;margin-top:22px;font-size:clamp(1.6rem,2.6vw,2rem);font-weight:700;letter-spacing:.01em;color:#fff}
+.contact-tel:hover{color:var(--gold-200)}
+.contact-list{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);display:grid;gap:14px}
+.contact-list div{display:grid;grid-template-columns:52px 1fr;gap:12px;font-size:.875rem;color:rgba(233,238,245,.8);align-items:baseline}
+.contact-list dt{font-size:.625rem;letter-spacing:.18em;color:var(--gold-400);font-weight:600}
+.contact-list a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.contact-person{margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:.8125rem;color:rgba(233,238,245,.62);line-height:1.7}
+.contact-person strong{color:#fff;font-weight:600}
+
+.side-stack{display:grid;gap:20px}
+.checklist{background:#fff;border:1px solid var(--line);padding:clamp(24px,3vw,34px)}
+.checklist h4{font-size:.6875rem;letter-spacing:.24em;color:var(--gold-600);font-weight:600}
+.checklist ul{list-style:none;padding:0;margin-top:16px;display:grid;gap:12px}
+.checklist li{display:grid;grid-template-columns:22px 1fr;gap:10px;font-size:.875rem;color:var(--muted);line-height:1.65}
+.checklist li b{color:var(--gold-600);font-weight:600;font-size:.75rem;letter-spacing:.06em}
+.checklist p{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.75rem;color:#6b7480;line-height:1.7}
+
+/* ---------- location ---------- */
+.map-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:0;margin-top:clamp(40px,5vw,58px);border:1px solid var(--line);background:#fff}
+.map-info{padding:clamp(28px,3.4vw,46px);display:flex;flex-direction:column;gap:22px}
+.map-info h3{font-size:1.1875rem;font-weight:700;letter-spacing:-.03em}
+.addr{font-size:1rem;line-height:1.8;color:var(--ink)}
+.addr span{display:block;font-size:.8125rem;color:var(--muted);margin-top:4px}
+.dl{display:grid;gap:10px;font-size:.875rem}
+.dl div{display:grid;grid-template-columns:24px 1fr;gap:12px;color:var(--muted)}
+.dl dt{color:var(--gold-600);font-weight:600;font-size:.75rem;letter-spacing:.1em}
+.dl dd{margin:0}
+.dl a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.map-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.map-links a{
+  display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border:1px solid var(--line);
+  font-size:.8125rem;font-weight:500;transition:border-color .3s,background .3s,color .3s;
+}
+.map-links a:hover{border-color:var(--navy-800);background:var(--navy-900);color:#fff}
+.map-frame{position:relative;min-height:420px;border-left:1px solid var(--line)}
+
+.addr-note{margin-top:2px;padding-top:14px;border-top:1px dashed var(--line);font-size:.8125rem;color:var(--muted);line-height:1.7}
+.addr-note strong{display:inline-block;font-size:.625rem;letter-spacing:.18em;color:var(--gold-600);font-weight:600;margin-right:8px}
+
+/* ---------- footer ---------- */
+.site-footer{background:var(--navy-950);color:rgba(233,238,245,.72);padding:clamp(52px,6vw,76px) 0 34px;position:relative}
+.footer-top{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.12)}
+.footer-brand{display:flex;gap:16px;align-items:flex-start}
+.footer-brand .mark{width:62px;height:64px;background:transparent;padding:0;flex:0 0 auto;filter:drop-shadow(0 6px 16px rgba(0,0,0,.45))}
+.footer-brand .mark img{width:100%;height:100%;object-fit:contain}
+.footer-brand strong{display:block;color:#fff;font-size:1.0625rem;font-weight:700;letter-spacing:.25em}
+.footer-brand em{display:block;font-style:normal;font-size:.5625rem;font-weight:500;letter-spacing:.092em;color:var(--gold-400);margin-top:6px}
+.footer-brand p{margin-top:14px;font-size:.8125rem;line-height:1.8;max-width:300px;color:rgba(233,238,245,.55)}
+.footer-col h4{font-size:.625rem;letter-spacing:.24em;color:var(--gold-400);font-weight:600;margin-bottom:16px}
+.footer-col ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.875rem}
+.footer-col a:hover{color:#fff}
+.footer-col li{color:rgba(233,238,245,.66)}
+.footer-bottom{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:26px;font-size:.75rem;color:rgba(233,238,245,.42)}.footer-legal{margin-top:32px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);display:grid;gap:7px;font-size:.75rem;color:rgba(233,238,245,.46);line-height:1.7}
+.footer-legal p{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0}
+.footer-legal b{color:rgba(233,238,245,.74);font-weight:600}
+.to-top{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;letter-spacing:.16em;color:rgba(233,238,245,.6)}
+.to-top:hover{color:var(--gold-200)}
+.to-top svg{width:14px;height:14px}
+
+/* ---------- vehicle modal ---------- */
+.vmodal{
+  position:fixed;inset:0;z-index:210;display:none;align-items:center;justify-content:center;
+  padding:clamp(10px,2.6vw,40px);background:rgba(5,15,29,.78);backdrop-filter:blur(5px);
+}
+.vmodal.is-open{display:flex;animation:fadeIn .3s var(--ease)}
+.vmodal-box{
+  position:relative;background:#fff;width:100%;max-width:1020px;max-height:92svh;overflow:auto;
+  -webkit-overflow-scrolling:touch;
+  box-shadow:0 40px 110px -40px rgba(0,0,0,.75);animation:modalIn .4s var(--ease);
+}
+.vmodal-grid{display:grid;grid-template-columns:1.04fr .96fr;align-items:stretch}
+.vm-photos{background:var(--navy-900);padding:clamp(14px,2vw,22px);display:grid;gap:10px;align-content:start}
+.vm-main{margin:0;overflow:hidden;background:var(--navy-900)}
+.vm-main img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;object-position:center;background:var(--navy-900)}
+.vm-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.vm-thumbs--4{grid-template-columns:repeat(4,1fr)}
+.vm-thumb{
+  display:block;padding:0;border:1px solid transparent;background:var(--navy-800);overflow:hidden;
+  cursor:pointer;transition:border-color .3s,opacity .3s;opacity:.72;
+}
+.vm-thumb:hover{opacity:1}
+.vm-thumb.is-active{opacity:1;border-color:var(--gold-500)}
+.vm-thumb img{display:block;width:100%;aspect-ratio:4/3;object-fit:contain;object-position:center;background:var(--navy-900)}
+.vmodal-info{padding:clamp(26px,3.4vw,44px) clamp(24px,3.2vw,42px) clamp(26px,3vw,38px);display:flex;flex-direction:column}
+.vmodal-info .eyebrow{color:var(--gold-600)}
+.vmodal-info h3{margin-top:14px;font-size:clamp(1.25rem,2vw,1.625rem);font-weight:700;letter-spacing:-.035em;line-height:1.35}
+.vmodal-info .lead{margin-top:12px;font-size:.875rem;color:var(--muted);line-height:1.85}
+.vmodal-info .vd-specs{margin-top:20px}
+.vmodal-cta{margin-top:auto;padding-top:26px;display:grid;gap:10px}
+.vmodal-cta .btn{width:100%}
+.vmodal-close{
+  position:absolute;top:14px;right:14px;z-index:3;width:40px;height:40px;display:grid;place-items:center;
+  border-radius:50%;background:rgba(255,255,255,.92);color:var(--navy-800);font-size:1.375rem;line-height:1;
+  box-shadow:0 6px 18px -8px rgba(0,0,0,.5);transition:background .3s,color .3s;
+}
+.vmodal-close:hover{background:var(--gold-500);color:#fff}
+body.vmodal-open{overflow:hidden}
+@media (max-width:900px){
+  .vmodal{padding:0;align-items:flex-end}
+  .vmodal-box{max-height:94svh;border-radius:0}
+  .vmodal-grid{grid-template-columns:1fr}
+  .vm-main img{aspect-ratio:16/11}
+  .vmodal-cta{margin-top:22px}
+}
+
+/* ---------- modal ---------- */
+.modal{
+  position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;
+  padding:24px;background:rgba(5,15,29,.72);backdrop-filter:blur(4px);
+}
+.modal.is-open{display:flex;animation:fadeIn .3s var(--ease)}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.modal-box{
+  position:relative;background:#fff;width:100%;max-width:560px;max-height:90svh;overflow:auto;
+  padding:clamp(28px,4vw,44px);box-shadow:0 40px 100px -40px rgba(0,0,0,.7);
+  animation:modalIn .4s var(--ease);
+}
+@keyframes modalIn{from{opacity:0;transform:translateY(18px) scale(.98)}to{opacity:1;transform:none}}
+.modal-box .eyebrow{color:var(--gold-600)}
+.modal-box h3{margin-top:16px;font-size:1.375rem;font-weight:700;letter-spacing:-.03em;line-height:1.4}
+.modal-box .sub{margin-top:10px;font-size:.875rem;color:var(--muted);line-height:1.8}
+.summary{margin-top:22px;border-top:1px solid var(--line)}
+.summary div{display:grid;grid-template-columns:88px 1fr;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:.875rem}
+.summary dt{color:var(--muted);font-size:.8125rem}
+.summary dd{margin:0;font-weight:500;color:var(--ink);word-break:break-all}
+.modal-actions{display:grid;gap:10px;margin-top:26px}
+.modal-close{
+  position:absolute;top:14px;right:14px;width:38px;height:38px;display:grid;place-items:center;
+  color:var(--muted);font-size:1.25rem;line-height:1;border-radius:50%;
+}
+.modal-close:hover{background:var(--bone);color:var(--ink)}
+.modal-note{margin-top:16px;font-size:.75rem;color:var(--muted);line-height:1.7}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.08s}
+.reveal.d2{transition-delay:.16s}
+.reveal.d3{transition-delay:.24s}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .nav{gap:26px}
+  .header-cta{padding:10px 16px;font-size:.8125rem}
+  .cruise-list{grid-template-columns:repeat(2,1fr)}
+  .fleet-grid{grid-template-columns:repeat(2,1fr)}
+  .gateway{grid-template-columns:repeat(2,1fr)}
+  .gate{padding:24px 24px 0 0}
+  .gate:nth-child(3){border-left:0;padding-left:0}
+  .gate:nth-child(3),.gate:nth-child(4){border-top:1px solid var(--line);margin-top:22px;padding-top:22px}
+  .inbound-body{grid-template-columns:1fr}
+  .mice{grid-template-columns:1fr}
+  .mice-media img{min-height:240px;max-height:300px}
+  .about-grid,.cruise-top,.safety-grid{grid-template-columns:1fr;gap:44px}
+  .about-facts{grid-template-columns:repeat(2,1fr)}
+  .about-facts div:nth-child(3){border-left:0;padding-left:0}
+  .about-facts div:nth-child(3),.about-facts div:nth-child(4){border-top:1px solid var(--line)}
+  .safety-figure{order:-1}
+  .quote-grid{grid-template-columns:1fr}
+  .vd-item{grid-template-columns:1fr}
+  .vd-item--reverse .vd-text{order:0}
+  .map-grid{grid-template-columns:1fr}
+  .map-frame{min-height:320px;border-left:0;border-top:1px solid var(--line)}
+  .map-shot{min-height:320px}
+}
+@media (max-width:860px){
+  .nav{
+    position:fixed;inset:0;flex-direction:column;justify-content:center;gap:8px;
+    background:rgba(5,15,29,.97);backdrop-filter:blur(10px);
+    opacity:0;pointer-events:none;transition:opacity .4s var(--ease);
+  }
+  body.menu-open .site-header{background:transparent;backdrop-filter:none;box-shadow:none}
+  body.menu-open .nav{opacity:1;pointer-events:auto}
+  .nav a{font-size:1.25rem;padding:14px 0;font-weight:600}
+  .nav-toggle{display:block}
+  .header-cta{display:none}
+  .hero{min-height:100svh}
+  .hero-media img{object-position:center 72%}
+  .hero-copy .eyebrow{letter-spacing:.16em;font-size:.6rem;line-height:1.6}
+  .hero-inner{padding:152px 0 40px}
+  .hero-actions{margin-top:28px}
+  .hero-trust{margin-top:18px;font-size:.75rem}
+  .hero-trust span+span::before{margin:0 10px}
+  .hero-lead{margin-top:20px}
+  .hero-facts{grid-template-columns:repeat(2,1fr);gap:0}
+  .hero-facts div{padding:20px 16px 0 0}
+  .hero-facts div:nth-child(3){padding-left:0;border-left:0}
+  .hero-facts div:nth-child(3),.hero-facts div:nth-child(4){border-top:1px solid rgba(255,255,255,.14);margin-top:18px;padding-top:18px}
+  .hero-facts div:nth-child(4){padding-left:16px}
+  .fleet-grid,.gallery-grid{grid-template-columns:1fr}
+  .about-facts{grid-template-columns:1fr}
+  .about-facts div,.about-facts div+div{padding:18px 0;border-left:0}
+  .about-facts div+div{border-top:1px solid var(--line)}
+  .process{grid-template-columns:repeat(2,1fr);gap:18px 20px}
+  .field-row{grid-template-columns:1fr}
+  .pills{grid-template-columns:1fr 1fr;gap:8px}
+  .gateway{grid-template-columns:1fr}
+  .gate,.gate+.gate{padding:20px 0;border-left:0;border-top:1px solid var(--line)}
+  .gate:first-child{border-top:0;padding-top:0}
+  .gate:nth-child(3),.gate:nth-child(4){margin-top:0}
+  .mice-media img{min-height:200px;max-height:240px}
+  .inbound-band img{aspect-ratio:16/10}
+  .pill-opt span{padding:12px 6px;font-size:.8125rem}
+  .footer-top{grid-template-columns:1fr 1fr;gap:32px}
+  .footer-brand{grid-column:1/-1}
+  .safety-badge{position:static;margin-top:14px;max-width:none;display:flex;align-items:center;gap:16px;padding:16px 20px}
+  .safety-badge p{margin:0}
+  .hero h1{font-size:clamp(1.9rem,7.4vw,2.6rem)}
+}
+@media (max-width:560px){
+  .wrap{padding:0 20px}
+  .section{padding:64px 0}
+  .cruise-list{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr 1fr}
+  .pill-opt span{font-size:.75rem;padding:11px 4px}
+  .form-card{padding:22px 18px}
+  .modal-box{padding:26px 20px}
+  .summary div{grid-template-columns:76px 1fr;gap:10px}
+  .footer-top{grid-template-columns:1fr;gap:28px}
+  .footer-bottom{flex-direction:column;align-items:flex-start;gap:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none}
+  .hero-copy .eyebrow,.hero h1,.hero-lead,.hero-actions,.hero-trust,.hero-facts{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#home" aria-label="명품고속관광 홈">
+      <span class="brand-mark"><img src="assets/logo-stamp.png" alt="명품고속관광 도장 로고"></span>
+      <span class="brand-text">
+        <span class="brand-name">(주)명품고속관광</span>
+        <span class="brand-en">MYUNG POOM EXPRESS TOUR</span>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="주요 메뉴">
+      <a href="#about">회사소개</a>
+      <a href="#cruise">크루즈</a>
+      <a href="#inbound">인바운드 행사</a>
+      <a href="#charter">일반·학교·통근</a>
+      <a href="#fleet">보유차량·서비스</a>
+      <a href="#quote">견적문의</a>
+    </nav>
+    <a class="header-cta" href="tel:0519211010">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
+      051-921-1010
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <picture class="hero-media">
+    <source media="(max-width:860px)" srcset="assets/hero-mobile.jpg">
+    <img src="assets/hero-desktop.jpg" alt="부산 크루즈터미널에서 일출을 배경으로 도열한 명품고속관광 버스 대열과 크루즈선" fetchpriority="high">
+  </picture>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow">BUSAN PREMIUM CHARTER · CRUISE &amp; INBOUND</span>
+      <h1><span class="h1-kicker">크루즈 · 인바운드 · 단체행사,</span>품격 있는 <span class="accent">이동</span>의 시작</h1>
+      <p class="hero-lead">
+        김해공항과 부산역, 국제여객·크루즈터미널에서 시작하는 인바운드 행사부터
+        기업·단체 전세와 크루즈터미널 대규모 배차까지. 45인승 대형·우등 버스와
+        정복을 갖춘 전담 승무원, 실시간 차량 관제로 일정에 정확하고 품격 있게 모시겠습니다.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn--gold" href="#quote">
+          견적 문의
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#inbound">
+          인바운드 행사 안내
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <p class="hero-trust">
+        <span>2013년 설립</span>
+        <span>부산광역시 정식 등록 전세버스운송사업</span>
+        <span>전용 차고지 보유</span>
+      </p>
+    </div>
+    <dl class="hero-facts">
+      <div><dt>FLEET</dt><dd>45·31·25·15인승 · 5종 보유</dd></div>
+      <div><dt>INBOUND</dt><dd>공항·역·터미널 픽업·샌딩</dd></div>
+      <div><dt>CONTROL</dt><dd>실시간 차량 관제 운행</dd></div>
+      <div><dt>SERVICE</dt><dd>정복 착용 전담 승무원</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="about-grid">
+      <div>
+        <span class="eyebrow reveal">About Us</span>
+        <div class="section-head">
+          <h2 class="reveal">한 대의 차보다,<br>하루의 일정 전체를 봅니다.</h2>
+          <p class="reveal d1">
+            (주)명품고속관광은 2013년 부산광역시에 설립한 이래
+            부산 사상구에 본사를 두고 크루즈터미널 행사 차량 배차와 인바운드, 기업·학교 단체 전세를 이어 왔습니다.
+            규모가 큰 일정일수록 준비의 차이가 드러난다고 믿습니다.
+          </p>
+        </div>
+        <dl class="pillars">
+          <div class="pillar reveal d1">
+            <dt>SAFETY</dt>
+            <dd>
+              <h3>안전</h3>
+              <p>정기 안전 점검과 실시간 차량 관제로 차량 상태와 운행 위치를 상시 확인합니다.</p>
+            </dd>
+          </div>
+          <div class="pillar reveal d2">
+            <dt>ON TIME</dt>
+            <dd>
+              <h3>정시</h3>
+              <p>입항·출항 시간에 맞춘 사전 배차 계획. 행사 당일 수십 대도 도열 시간을 지킵니다.</p>
+            </dd>
+          </div>
+          <div class="pillar reveal d3">
+            <dt>SERVICE</dt>
+            <dd>
+              <h3>품격</h3>
+              <p>정복을 갖춘 전담 승무원이 탑승 안내부터 짐 운반까지 세심하게 챙깁니다.</p>
+            </dd>
+          </div>
+        </dl>
+      </div>
+      <figure class="about-figure reveal d1">
+        <div class="frame">
+          <img src="assets/fleet.jpg" alt="일출 무렵 크루즈터미널에 도열한 명품고속관광 버스와 정복을 입은 기사단" loading="lazy">
+        </div>
+        <figcaption>부산항 크루즈터미널 · 행사 차량 도열 현장</figcaption>
+      </figure>
+    </div>
+
+    <dl class="about-facts reveal">
+      <div><dt>SINCE 2013</dt><dd>부산광역시 설립 법인</dd></div>
+      <div><dt>REGISTERED</dt><dd>부산광역시 정식 등록 사업자</dd></div>
+      <div><dt>GARAGE</dt><dd>사하구 장림동 1,819㎡ 전용 차고지</dd></div>
+      <div><dt>FLEET</dt><dd>45·31·25·15인승 · 5종 보유</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- CRUISE -->
+<section class="section section--navy cruise" id="cruise">
+  <div class="wrap">
+    <div class="cruise-top">
+      <div>
+        <span class="eyebrow eyebrow--light reveal">Cruise Terminal</span>
+        <div class="section-head">
+          <h2 class="reveal">크루즈터미널 행사,<br>수십 대 동시 배차까지.</h2>
+          <p class="reveal d1">
+            부산항 북항과 영도 크루즈터미널에서 여행사·크루즈사 행사 차량을 담당해 왔습니다.
+            터미널 출입 행정 같은 절차부터 현장 도열, 운행 관제까지
+            한 창구에서 처리합니다.
+          </p>
+        </div>
+      </div>
+      <figure class="cruise-figure reveal d2">
+        <img src="assets/mice-dawn.jpg" alt="일출 무렵 부산항 크루즈터미널 주차장에 열 지어 도열한 명품고속관광 버스 10여 대와 정복을 입은 기사단" loading="lazy">
+        <figcaption class="cap">부산항 크루즈터미널 · 일출 차량 도열</figcaption>
+      </figure>
+    </div>
+
+    <div class="cruise-list">
+      <article class="cruise-item reveal">
+        <span class="no">01</span>
+        <h3>대규모 동시 배차</h3>
+        <p>대형 크루즈 입항일에 맞춰 수십 대 규모의 차량을 한 번에 배차하고 운영합니다.</p>
+      </article>
+      <article class="cruise-item reveal d1">
+        <span class="no">02</span>
+        <h3>터미널 출입 행정</h3>
+        <p>터미널 출입과 관련한 행정 절차를 체계적으로 처리합니다.</p>
+      </article>
+      <article class="cruise-item reveal d2">
+        <span class="no">03</span>
+        <h3>실시간 차량 관제</h3>
+        <p>관제 시스템으로 차량 위치와 운행 상태를 확인하며 돌발 상황에 즉시 대응합니다.</p>
+      </article>
+      <article class="cruise-item reveal d3">
+        <span class="no">04</span>
+        <h3>VIP · 우등 의전</h3>
+        <p>VIP 의전과 우등 차량 편성, 코스 운영을 한 담당자가 함께 준비합니다.</p>
+      </article>
+    </div>
+
+    <a class="jump-link reveal" href="#inbound">
+      인바운드 행사·투어 안내 자세히 보기
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+
+    <div class="process">
+      <div class="step reveal"><span>STEP 01</span><h4>일정 · 물량 협의</h4></div>
+      <div class="step reveal d1"><span>STEP 02</span><h4>배차 계획 · 출입 행정</h4></div>
+      <div class="step reveal d2"><span>STEP 03</span><h4>현장 도열 · 탑승 안내</h4></div>
+      <div class="step reveal d3"><span>STEP 04</span><h4>운행 관제 · 정산</h4></div>
+    </div>
+
+    <div class="cruise-cta reveal">
+      <a class="btn btn--gold" href="#quote">크루즈·제휴 상담
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <div class="tel">
+        <small>DIRECT LINE</small>
+        <strong><a href="tel:0519211010">051-921-1010</a></strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INBOUND -->
+<section class="section inbound" id="inbound">
+  <div class="wrap">
+    <span class="eyebrow reveal">Inbound Tours &amp; Events</span>
+    <div class="section-head">
+      <h2 class="reveal">김해공항에서 영남권까지,<br>인바운드 행사를 전담합니다.</h2>
+      <p class="reveal d1">
+        외국인 단체가 부산에 닿는 첫 순간부터 마지막 배웅까지.
+        공항·역·터미널 픽업과 샌딩, 일일·숙박 투어, MICE 행사 차량을
+        여행사·인솔자와 한 팀처럼 준비합니다.
+      </p>
+    </div>
+
+    <figure class="inbound-band reveal">
+      <img src="assets/inbound-band.jpg" alt="아자마라 크루즈선과 한복 환영단, 그 앞에 도열한 명품고속관광 버스 대열" loading="lazy">
+      <figcaption><em>BUSAN · CRUISE TERMINAL</em>크루즈 입항 행사 · 한복 환영단과 버스 도열 현장</figcaption>
+    </figure>
+
+    <div class="gateway">
+      <article class="gate reveal">
+        <span class="no">01</span>
+        <h3>김해국제공항</h3>
+        <span class="en">GIMHAE INTL. AIRPORT</span>
+        <p>도착·출발 항공편 시각에 맞춘 픽업·샌딩. 인원과 수하물 규모에 따라 차량을 나눠 배차합니다.</p>
+      </article>
+      <article class="gate reveal d1">
+        <span class="no">02</span>
+        <h3>부산역</h3>
+        <span class="en">BUSAN STATION · KTX</span>
+        <p>KTX 도착 시각에 맞춰 대기하고, 단체 인원과 짐 양에 맞는 차량을 조합해 배차합니다.</p>
+      </article>
+      <article class="gate reveal d2">
+        <span class="no">03</span>
+        <h3>부산국제여객터미널</h3>
+        <span class="en">INT'L PASSENGER TERMINAL</span>
+        <p>일본·중국 정기 여객선 입출항에 맞춘 픽업·샌딩과 시내 투어 연계.</p>
+      </article>
+      <article class="gate reveal d3">
+        <span class="no">04</span>
+        <h3>크루즈터미널</h3>
+        <span class="en">CRUISE TERMINAL · 북항·영도</span>
+        <p>입항·출항 시각을 기준으로 도열하고, 터미널 출입 행정까지 직접 처리합니다.</p>
+      </article>
+    </div>
+
+    <div class="inbound-body">
+      <div>
+        <h3 class="sub-label reveal">주요 인바운드 투어 코스</h3>
+        <div class="course-list">
+          <article class="course reveal">
+            <div class="course-head"><span class="region">BUSAN</span><span class="period">당일 · 1박 2일</span></div>
+            <h3>부산 시내 명소</h3>
+            <ul>
+              <li>해운대</li><li>광안리</li><li>감천문화마을</li><li>용궁사</li><li>자갈치시장</li><li>태종대</li>
+            </ul>
+          </article>
+          <article class="course reveal d1">
+            <div class="course-head"><span class="region">GYEONGJU</span><span class="period">당일 · 1박 2일</span></div>
+            <h3>경주 역사·감성 코스</h3>
+            <ul>
+              <li>불국사</li><li>대릉원</li><li>첨성대</li><li>황리단길</li><li>동궁과 월지</li>
+            </ul>
+          </article>
+          <article class="course reveal d2">
+            <div class="course-head"><span class="region">YEONGNAM</span><span class="period">1박 2일 · 연계</span></div>
+            <h3>영남권 연계 코스</h3>
+            <ul>
+              <li>울산</li><li>대구</li><li>통영</li><li>거제</li><li>남해</li>
+            </ul>
+          </article>
+          <p class="course-note reveal">항공편·입항 시각과 단체 성향에 맞춰 코스와 배차를 다시 짭니다. 가이드·인솔자와 협의해 최적 동선을 제안합니다.</p>
+        </div>
+      </div>
+
+      <aside class="support reveal d1">
+        <span class="eyebrow">For Travel Agencies &amp; Land Operators</span>
+        <h3>여행사·인솔자 전담 지원</h3>
+        <ul>
+          <li><b>01</b><div><strong>다국어 가이드·인솔자 실시간 공조</strong>가이드·인솔자와 같은 채널에서 일정을 확인하고 현장 상황을 즉시 공유합니다.</div></li>
+          <li><b>02</b><div><strong>호차 표지판 · 터미널 출입 행정</strong>차량별 호차 표지판을 제작해 부착하고, 터미널 출입과 관련한 행정 절차를 직접 처리합니다.</div></li>
+          <li><b>03</b><div><strong>정시 도열</strong>항공편·입항 시각을 기준으로 도열 시간을 역산해, 단체가 나오는 순간 차량이 대기합니다.</div></li>
+          <li><b>04</b><div><strong>일정 변경 즉각 대응</strong>지연·코스 변경 시 관제로 위치를 확인하고 즉시 재배차합니다.</div></li>
+        </ul>
+        <p class="note">지난 행사 자료와 운행 기록을 바탕으로 다음 일정의 배차안을 미리 준비해 드립니다.</p>
+      </aside>
+    </div>
+
+    <div class="mice reveal">
+      <figure class="mice-media">
+        <img src="assets/cruise-dawn.jpg" alt="크루즈선이 정박한 부산항 크루즈터미널 앞에 정복을 입은 기사단과 나란히 도열한 명품고속관광 버스" loading="lazy">
+      </figure>
+      <div class="mice-body">
+        <span class="eyebrow eyebrow--light">MICE · Corporate Incentive</span>
+        <h3>국제회의·기업 인센티브,<br>규모가 커져도 한 창구에서.</h3>
+        <p>수백 명이 한 번에 도착하는 행사는 차량 대수보다 운영이 관건입니다. 대규모 단체 동시 배차와 VIP·우등 의전 차량을 함께 편성하고, 호차별 승무원을 고정 배치해 도열부터 복귀까지 책임집니다.</p>
+        <dl class="mice-facts">
+          <div><dt>DISPATCH</dt><dd>수십 대 규모도 일괄 배차·도열</dd></div>
+          <div><dt>VIP</dt><dd>우등·의전 차량 별도 편성</dd></div>
+          <div><dt>CONTACT</dt><dd>견적·배차·정산까지 한 담당자</dd></div>
+        </dl>
+        <div class="mice-actions">
+          <a class="btn btn--gold" href="#quote">인바운드·MICE 상담
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SAFETY -->
+<section class="section section--bone" id="safety">
+  <div class="wrap">
+    <div class="safety-grid">
+      <figure class="safety-figure reveal">
+        <img src="assets/safety.jpg" alt="부산항 북항 크루즈터미널에서 크루즈선 앞에 모여 행사 전 브리핑을 하는 명품고속관광 승무원들" loading="lazy">
+        <div class="safety-badge">
+          <strong>CREW</strong>
+          <p>정복을 갖춘 전담 승무원이 행사 전 브리핑으로 일정을 다시 맞춥니다.</p>
+        </div>
+      </figure>
+      <div>
+        <span class="eyebrow reveal">Safety &amp; Crew</span>
+        <div class="section-head">
+          <h2 class="reveal">운행의 마지막은<br>사람입니다.</h2>
+          <p class="reveal d1">
+            같은 차량이라도 누가 모시느냐에 따라 여정의 인상은 달라집니다.
+            명품고속관광은 차량 점검과 배차 계획, 그리고 승무원 교육을 같은 기준으로 관리합니다.
+          </p>
+        </div>
+        <div class="safety-points">
+          <div class="safety-point reveal d1">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+            <div><h3>정기 안전 점검</h3><p>운행 전 차량 상태를 확인하고 정기 점검 이력을 관리합니다.</p></div>
+          </div>
+          <div class="safety-point reveal d2">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 8v4l3 2"/><circle cx="12" cy="12" r="9"/></svg></span>
+            <div><h3>시간에 맞춘 배차</h3><p>크루즈 입항·출항과 행사 시작 시간을 기준으로 도열 시간을 역산해 배차합니다.</p></div>
+          </div>
+          <div class="safety-point reveal d3">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg></span>
+            <div><h3>실시간 관제</h3><p>관제 시스템으로 차량 위치와 운행 상태를 실시간 확인합니다.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHARTER -->
+<section class="section" id="charter">
+  <div class="wrap">
+    <span class="eyebrow reveal">Charter · School · Commute</span>
+    <div class="section-head">
+      <h2 class="reveal">일반·학교·통근</h2>
+      <p class="reveal d1">크루즈·인바운드 행사 외에 단체 전세, 학교 행사, 기업 통근까지 같은 기준으로 준비합니다.</p>
+    </div>
+    <div class="charter-grid">
+      <article class="charter-card reveal">
+        <span class="no">01</span>
+        <h3>일반 단체 전세</h3>
+        <p>동호회·산악회·가족모임·골프·웨딩까지 인원과 일정에 맞춰 전 차종으로 배차합니다. 45인승 대형부터 15인승 쏠라티까지 한 창구에서 조합합니다.</p>
+        <a class="charter-link" href="#quote">견적 문의
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+      <article class="charter-card reveal d1">
+        <span class="no">02</span>
+        <h3>학교·교육기관</h3>
+        <p>수학여행·현장체험학습·수련회·대학 행사를 맡습니다. 행사 전 차량 안전점검과 전담 승무원 배치, 정시 운행으로 일정을 지킵니다.</p>
+        <a class="charter-link" href="#quote">견적 문의
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+      <article class="charter-card reveal d2">
+        <span class="no">03</span>
+        <h3>기업·기관 통근</h3>
+        <p>출퇴근 정기 셔틀과 사옥·공단 노선을 맞춤 설계합니다. 전담 기사 고정 배차와 실시간 GPS 관제로 매일 같은 시간에 운행합니다.</p>
+        <a class="charter-link" href="#quote">견적 문의
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FLEET -->
+<section class="section" id="fleet">
+  <div class="wrap">
+    <span class="eyebrow reveal">Fleet &amp; Service</span>
+    <div class="section-head">
+      <h2 class="reveal">보유 차량과 서비스</h2>
+      <p class="reveal d1">단체 규모와 일정에 맞춰 차량을 조합합니다. 대형 버스부터 셔틀까지 한 곳에서 준비합니다.</p>
+    </div>
+    <div class="fleet-grid">
+      <article class="vehicle reveal" data-vehicle="large">
+        <figure class="vehicle-media vehicle-media--seats">
+          <img src="assets/vehicle-interior45.jpg" alt="名品 시트커버와 2+2 배열, 무늬 천장등이 보이는 45인승 대형 전세버스 실내" loading="lazy">
+        </figure>
+        <span class="tag">LARGE</span>
+        <h3>45인승 대형 전세버스</h3>
+        <p>KIA 그랜버드·현대 유니버스 등 최신형 대형 차량으로 단체 전세와 장거리 여행에 적합합니다. 2+2 배열과 名品 시트커버로 단체 인원도 편안하게 모십니다.</p>
+        <div class="spec">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 12H4M4 12V7a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v5M4 12v5h3v2h3v-2h4v2h3v-2h3v-5"/></svg>
+          단체 · 장거리 · 정기 운행
+        </div>
+        <span class="vehicle-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <button class="vehicle-hit" type="button" aria-haspopup="dialog" aria-label="45인승 대형 전세버스 상세 보기"></button>
+      </article>
+      <article class="vehicle reveal d1" data-vehicle="premium">
+        <figure class="vehicle-media vehicle-media--tall">
+          <img src="assets/vehicle-interior.jpg" alt="名品 자수가 새겨진 헤드레스트와 2+1 우등 배열이 보이는 31인승 우등 리무진 실내" loading="lazy">
+        </figure>
+        <span class="tag">PREMIUM</span>
+        <h3>31인승 우등 리무진</h3>
+        <p>KIA 그랜버드 실크로드 리무진. 2+1 우등 배열과 名品 자수 헤드레스트로 적은 인원도 편안하게 모십니다.</p>
+        <div class="spec">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 12H4M4 12V7a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v5M4 12v5h3v2h3v-2h4v2h3v-2h3v-5"/></svg>
+          VIP 의전 · 소규모 단체
+        </div>
+        <span class="vehicle-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <button class="vehicle-hit" type="button" aria-haspopup="dialog" aria-label="31인승 우등 리무진 상세 보기"></button>
+      </article>
+      <article class="vehicle reveal d2" data-vehicle="county">
+        <figure class="vehicle-media">
+          <img src="assets/vehicle-county-front.jpg" alt="명품고속관광 현대 카운티 25인승 소형 버스 정면" loading="lazy">
+        </figure>
+        <span class="tag">MINI</span>
+        <h3>현대 카운티 25인승</h3>
+        <p>소규모 단체와 근거리 이동에 맞는 25인승 소형 버스입니다. 좁은 진입로와 식당 앞에서도 무리 없이 접근합니다.</p>
+        <div class="spec">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 12H4M4 12V7a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v5M4 12v5h3v2h3v-2h4v2h3v-2h3v-5"/></svg>
+          소규모 단체 · 근거리 · 셔틀
+        </div>
+        <span class="vehicle-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <button class="vehicle-hit" type="button" aria-haspopup="dialog" aria-label="현대 카운티 25인승 상세 보기"></button>
+      </article>
+      <article class="vehicle reveal d3" data-vehicle="solati">
+        <figure class="vehicle-media">
+          <img src="assets/vehicle-solati.jpg" alt="명품고속관광 현대 쏠라티 15인승 VIP 밴" loading="lazy">
+        </figure>
+        <span class="tag">VIP BAN</span>
+        <h3>현대 쏠라티 15인승</h3>
+        <p>15인승 프라이빗 밴. 소수 인원을 조용하고 편안하게 모시는 VIP 의전·프라이빗 투어에 알맞습니다.</p>
+        <div class="spec">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 12H4M4 12V7a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v5M4 12v5h3v2h3v-2h4v2h3v-2h3v-5"/></svg>
+          VIP 의전 · 프라이빗 투어
+        </div>
+        <span class="vehicle-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <button class="vehicle-hit" type="button" aria-haspopup="dialog" aria-label="현대 쏠라티 15인승 상세 보기"></button>
+      </article>
+      <article class="vehicle reveal" data-vehicle="sprinter">
+        <figure class="vehicle-media">
+          <img src="assets/vehicle-sprinter.jpg" alt="명품고속관광 벤츠 스프린터 15인승 VIP 리무진 옆모습" loading="lazy">
+        </figure>
+        <span class="tag">LUXURY</span>
+        <h3>벤츠 스프린터 15인승 VIP</h3>
+        <p>메르세데스-벤츠 스프린터 15인승 리무진입니다. 프리미엄 의전과 소규모 인바운드에 격식 있게 준비합니다.</p>
+        <div class="spec">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 12H4M4 12V7a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v5M4 12v5h3v2h3v-2h4v2h3v-2h3v-5"/></svg>
+          15인승 · 프리미엄 의전 · 인바운드
+        </div>
+        <span class="vehicle-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <button class="vehicle-hit" type="button" aria-haspopup="dialog" aria-label="벤츠 스프린터 15인승 VIP 상세 보기"></button>
+      </article>
+      <article class="vehicle reveal d1" data-vehicle="shuttle">
+        <figure class="vehicle-media">
+          <img src="assets/vehicle-shuttle.jpg" alt="크루즈터미널에 도열한 명품고속관광 버스와 승무원, 크루즈 셔틀 운행 현장" loading="lazy">
+        </figure>
+        <span class="tag">SHUTTLE</span>
+        <h3>크루즈 셔틀</h3>
+        <p>터미널과 시내 주요 거점을 잇는 셔틀 운행. 입항 일정에 맞춰 탄력적으로 운영합니다.</p>
+        <div class="spec">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 12H4M4 12V7a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v5M4 12v5h3v2h3v-2h4v2h3v-2h3v-5"/></svg>
+          터미널 · 시내 · 단거리
+        </div>
+        <span class="vehicle-more">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <button class="vehicle-hit" type="button" aria-haspopup="dialog" aria-label="크루즈 셔틀 상세 보기"></button>
+      </article>
+    </div>
+
+    <div class="usecases reveal">
+      <h3>이런 일정을 함께합니다</h3>
+      <div class="chips">
+        <span>크루즈 행사</span>
+        <span>인바운드 투어·MICE</span>
+        <span>기업·단체 전세</span>
+        <span>학교·수학여행·체험학습</span>
+        <span>골프·리조트 셔틀</span>
+        <span>웨딩·가족행사</span>
+        <span>정기 통근·행사 지원</span>
+      </div>
+      <p class="notice">
+        전 차량 정기 안전 점검 · 정복 착용 전담 승무원 · 실시간 차량 관제 운행.
+        행사 규모와 이동 동선을 알려 주시면 차량 대수와 시간표를 함께 짜 드립니다.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section section--bone" id="gallery">
+  <div class="wrap">
+    <span class="eyebrow reveal">On Site</span>
+    <div class="section-head">
+      <h2 class="reveal">현장 스케치</h2>
+      <p class="reveal d1">크루즈 입항일 새벽, 도열을 마친 차량과 승무원들. 사진은 실제 운행 현장입니다.</p>
+    </div>
+    <div class="gallery-grid">
+      <figure class="shot shot--briefing reveal">
+        <img src="assets/briefing.jpg" alt="스펙트럼 오브 더 시즈호 앞에서 원을 그려 서서 행사 전 브리핑을 하는 명품고속관광 승무원들" loading="lazy">
+        <figcaption><em>BRIEFING</em>행사 전 현장 브리핑</figcaption>
+      </figure>
+      <figure class="shot reveal d1">
+        <img src="assets/g1.jpg" alt="명품고속관광 도색 차량이 크루즈터미널 주차장에 나란히 도열한 모습" loading="lazy">
+        <figcaption><em>BUSAN · CRUISE TERMINAL</em>명품고속관광 도색 차량 대열</figcaption>
+      </figure>
+      <figure class="shot reveal d2">
+        <img src="assets/g3.jpg" alt="정복을 입은 기사님들이 버스 앞에 서 있는 크루즈터미널 현장" loading="lazy">
+        <figcaption><em>CREW ON DUTY</em>정복 착용 승무원 대기</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="section" id="quote">
+  <div class="wrap">
+    <span class="eyebrow reveal">Quotation</span>
+    <div class="section-head">
+      <h2 class="reveal">실시간 간편 견적·예약 문의</h2>
+      <p class="reveal d1">아래 내용을 남겨 주시면 담당자가 확인 후 연락드립니다. 급한 일정은 대표전화로 문의해 주세요.</p>
+    </div>
+
+    <div class="quote-grid">
+      <form class="form-card reveal" id="quoteForm" novalidate>
+        <div class="field">
+          <label>이용 구분 <span class="req">*</span></label>
+          <div class="pills" role="radiogroup" aria-label="이용 구분">
+            <label class="pill-opt"><input type="radio" name="useType" value="일반 전세" checked><span>일반 전세</span></label>
+            <label class="pill-opt"><input type="radio" name="useType" value="크루즈 행사"><span>크루즈 행사</span></label>
+            <label class="pill-opt"><input type="radio" name="useType" value="인바운드 투어"><span>인바운드 투어</span></label>
+            <label class="pill-opt"><input type="radio" name="useType" value="기업·MICE"><span>기업·MICE</span></label>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field" id="f-date">
+            <label for="startDate">출발일 <span class="req">*</span></label>
+            <input type="date" id="startDate" name="startDate" required>
+            <p class="error">출발일을 선택해 주세요.</p>
+          </div>
+          <div class="field" id="f-count">
+            <label for="people">인원 <span class="req">*</span></label>
+            <input type="number" id="people" name="people" min="1" max="200" placeholder="예) 40" inputmode="numeric" required>
+            <p class="error">인원을 입력해 주세요.</p>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field" id="f-from">
+            <label for="fromPlace">출발지 <span class="req">*</span></label>
+            <input type="text" id="fromPlace" name="fromPlace" placeholder="예) 부산항 국제여객터미널" required>
+            <p class="error">출발지를 입력해 주세요.</p>
+          </div>
+          <div class="field" id="f-to">
+            <label for="toPlace">목적지 <span class="req">*</span></label>
+            <input type="text" id="toPlace" name="toPlace" placeholder="예) 경주 불국사" required>
+            <p class="error">목적지를 입력해 주세요.</p>
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="buses">차량 대수</label>
+            <input type="number" id="buses" name="buses" min="1" max="100" placeholder="예) 3" inputmode="numeric">
+          </div>
+          <div class="field">
+            <label for="name">성함</label>
+            <input type="text" id="name" name="name" placeholder="예) 홍길동">
+          </div>
+        </div>
+
+        <div class="field-row">
+          <div class="field" id="f-tel">
+            <label for="tel">연락처 <span class="req">*</span></label>
+            <input type="tel" id="tel" name="tel" placeholder="예) 010-0000-0000" inputmode="tel" required>
+            <p class="error">연락처를 정확히 입력해 주세요.</p>
+          </div>
+          <div class="field" id="f-email">
+            <label for="email">회신받을 이메일 <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="example@email.com" autocomplete="email" inputmode="email" required>
+            <p class="error">이메일 주소를 정확히 입력해 주세요.</p>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="memo">문의 내용</label>
+          <textarea id="memo" name="memo" placeholder="행사 일정, 이동 코스, 차량 종류 등 궁금하신 내용을 적어 주세요."></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--gold form-submit">
+          견적 문의 보내기
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+        <p class="form-note">
+          보내기를 누르면 입력하신 내용으로 메일 앱이 바로 열리고, 받는 사람이 <strong>mptour10@hanmail.net</strong>으로 채워집니다. 메일 앱이 열리지 않으면 확인 창의 안내를 따라 주세요.
+        </p>
+      </form>
+
+      <div class="side-stack">
+      <aside class="contact-card reveal d1" id="contact">
+        <span class="eyebrow eyebrow--light">Contact</span>
+        <h3>전화 한 통이면<br>충분합니다.</h3>
+        <a class="contact-tel" href="tel:0519211010">051-921-1010</a>
+        <dl class="contact-list">
+          <div><dt>TEL</dt><dd><a href="tel:0519211010">051-921-1010</a></dd></div>
+          <div><dt>FAX</dt><dd>051-313-8313</dd></div>
+          <div><dt>E-MAIL</dt><dd><a href="mailto:mptour10@hanmail.net">mptour10@hanmail.net</a></dd></div>
+          <div><dt>ADDR</dt><dd>부산광역시 사상구 새벽로 218, 203호</dd></div>
+        </dl>
+        <p class="contact-person">
+          행사 물량과 일정을 말씀해 주시면 배차 계획안을 함께 준비합니다.
+        </p>
+      </aside>
+      <div class="checklist reveal d2">
+        <h4>문의 전에 알려주시면 좋은 정보</h4>
+        <ul>
+          <li><b>01</b><span>출발일과 출발 시간</span></li>
+          <li><b>02</b><span>출발지 · 목적지 (경유지 포함)</span></li>
+          <li><b>03</b><span>인원과 필요한 차량 대수</span></li>
+          <li><b>04</b><span>크루즈 입항·출항 일정 (해당 시)</span></li>
+          <li><b>05</b><span>인바운드: 항공편·가이드·인솔자 정보</span></li>
+        </ul>
+        <p>내용을 알려주시면 차량 대수와 운행 시간표를 함께 짜서 안내드립니다.</p>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="section section--bone" id="location">
+  <div class="wrap">
+    <span class="eyebrow reveal">Location</span>
+    <div class="section-head">
+      <h2 class="reveal">오시는 길</h2>
+    </div>
+    <div class="map-grid reveal">
+      <div class="map-info">
+        <h3>(주)명품고속관광</h3>
+        <p class="addr">부산광역시 사상구 새벽로 218, 203호<span>MYUNG POOM EXPRESS TOUR</span></p>
+        <dl class="dl">
+          <div><dt>T.</dt><dd><a href="tel:0519211010">051-921-1010</a></dd></div>
+          <div><dt>F.</dt><dd>051-313-8313</dd></div>
+          <div><dt>E.</dt><dd><a href="mailto:mptour10@hanmail.net">mptour10@hanmail.net</a></dd></div>
+          <div><dt>WAY</dt><dd>도시철도 2호선 사상역(서부시외버스터미널)에서 차량 약 5분 거리입니다.</dd></div>
+        </dl>
+        <p class="addr-note"><strong>전용 차고지</strong>부산광역시 사하구 장림동 989-24 (1,819㎡)</p>
+        <div class="map-links">
+          <a href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EC%82%AC%EC%83%81%EA%B5%AC%20%EC%83%88%EB%B2%BD%EB%A1%9C%20218" target="_blank" rel="noopener">네이버 지도</a>
+          <a href="https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%20%EC%82%AC%EC%83%81%EA%B5%AC%20%EC%83%88%EB%B2%BD%EB%A1%9C%20218" target="_blank" rel="noopener">카카오맵</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=35.160472,128.984367" target="_blank" rel="noopener">구글 지도</a>
+        </div>
+      </div>
+      <div class="map-frame">
+        <a class="map-shot" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EC%82%AC%EC%83%81%EA%B5%AC%20%EC%83%88%EB%B2%BD%EB%A1%9C%20218" target="_blank" rel="noopener" aria-label="새 창에서 네이버 지도로 명품고속관광 위치 보기">
+          <img src="assets/map.jpg" alt="부산 사상구 새벽로 218 명품고속관광 주변 지도">
+          <span class="map-pin"><span>(주)명품고속관광</span><i></i></span>
+          <span class="map-open">지도에서 크게 보기
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M14 4h6v6M20 4l-8 8M9 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-4"/></svg>
+          </span>
+          <span class="map-credit">© OpenStreetMap contributors</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="mark"><img src="assets/logo-stamp-white.png" alt="명품고속관광 도장 로고"></span>
+        <div>
+          <strong>(주)명품고속관광</strong>
+          <em>MYUNG POOM EXPRESS TOUR</em>
+          <p>전세·통근버스 | 국내·해외여행 | 크루즈 | MICE<br>부산에서 가장 품격 있는 이동을 준비합니다.</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>MENU</h4>
+        <ul>
+          <li><a href="#about">회사소개</a></li>
+          <li><a href="#cruise">크루즈</a></li>
+          <li><a href="#inbound">인바운드 행사</a></li>
+          <li><a href="#charter">일반·학교·통근</a></li>
+          <li><a href="#fleet">보유차량·서비스</a></li>
+          <li><a href="#quote">견적문의</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>CONTACT</h4>
+        <ul>
+          <li>부산광역시 사상구 새벽로 218, 203호</li>
+          <li>T. <a href="tel:0519211010">051-921-1010</a></li>
+          <li>F. 051-313-8313</li>
+          <li>E. <a href="mailto:mptour10@hanmail.net">mptour10@hanmail.net</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-legal">
+      <p>
+        <span>법인명 <b>(주)명품고속관광</b></span>
+        <span>대표 <b>박성원</b></span>
+        <span>사업자등록번호 <b>606-86-46939</b></span>
+        <span>설립 2013. 06. 17</span>
+      </p>
+      <p>
+        <span>주사무소 부산광역시 사상구 새벽로 218, 203호 (괘법동)</span>
+        <span>차고지 부산광역시 사하구 장림동 989-24 (1,819㎡)</span>
+      </p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 (주)명품고속관광. All rights reserved.</span>
+      <a class="to-top" href="#home">TOP
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- VEHICLE MODAL -->
+<div class="vmodal" id="vmodal" role="dialog" aria-modal="true" aria-labelledby="vmTitle" aria-hidden="true">
+  <div class="vmodal-box">
+    <button class="vmodal-close" id="vmClose" type="button" aria-label="닫기">×</button>
+    <div class="vmodal-grid">
+      <div class="vm-photos">
+        <figure class="vm-main"><img id="vmMain" alt=""></figure>
+        <div class="vm-thumbs" id="vmThumbs"></div>
+      </div>
+      <div class="vmodal-info">
+        <span class="eyebrow" id="vmEyebrow">Vehicle Detail</span>
+        <h3 id="vmTitle"></h3>
+        <p class="lead" id="vmLead"></p>
+        <dl class="vd-specs" id="vmSpecs"></dl>
+        <div class="vmodal-cta">
+          <a class="btn btn--gold" id="vmQuote" href="#quote">이 차량으로 견적 문의
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <p class="modal-note">일정과 인원을 남겨 주시면 이 차종으로 가능한 배차를 바로 확인해 드립니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="닫기">×</button>
+    <span class="eyebrow">Check &amp; Send</span>
+    <h3 id="modalTitle">문의 내용을 확인해 주세요</h3>
+    <p class="sub">메일 앱을 바로 열었습니다. 열리지 않았다면 아래 <strong>메일 앱 다시 열기</strong>를 누르거나 <strong>내용 복사</strong>로 붙여 넣어 보내 주세요.</p>
+    <dl class="summary" id="summary"></dl>
+    <div class="modal-actions">
+      <a class="btn btn--gold" id="mailSend" href="#">메일 앱 다시 열기
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4h16v16H4z" opacity="0"/><path d="m3 7 9 6 9-6"/><path d="M3 7v10h18V7"/></svg>
+      </a>
+      <button type="button" class="btn btn--line" id="copySummary">내용 복사</button>
+      <a class="btn btn--line" id="callDirect" href="tel:0519211010">전화로 바로 문의 (051-921-1010)</a>
+    </div>
+    <p class="modal-note">급한 일정이거나 대량 배차가 필요하시면 전화가 가장 빠릅니다.</p>
+  </div>
+</div>
+
+<script>
+(function () {
+  var header = document.getElementById('siteHeader');
+  var nav = document.getElementById('nav');
+  var toggle = document.getElementById('navToggle');
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+
+  /* header state */
+  function onScroll() {
+    if (window.scrollY > 40) header.classList.add('is-solid');
+    else header.classList.remove('is-solid');
+    if (window.scrollY < 240) {
+      navLinks.forEach(function (a) { a.classList.remove('is-active'); });
+    }
+  }
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  /* mobile menu */
+  function closeMenu() {
+    document.body.classList.remove('menu-open');
+    toggle.setAttribute('aria-expanded', 'false');
+    toggle.setAttribute('aria-label', '메뉴 열기');
+  }
+  toggle.addEventListener('click', function () {
+    var open = document.body.classList.toggle('menu-open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+  });
+  navLinks.forEach(function (a) { a.addEventListener('click', closeMenu); });
+  window.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeMenu(); });
+
+  /* reveal on scroll */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+    revealEls.forEach(function (el) { io.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* active nav */
+  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window && sections.length) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        if (window.scrollY < 240) return;
+        var id = '#' + entry.target.id;
+        navLinks.forEach(function (a) { a.classList.toggle('is-active', a.getAttribute('href') === id); });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { spy.observe(s); });
+  }
+
+  /* date min = today */
+  var dateInput = document.getElementById('startDate');
+  var now = new Date();
+  var local = new Date(now.getTime() - now.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+  dateInput.min = local;
+
+  /* quote form */
+  var form = document.getElementById('quoteForm');
+  var modal = document.getElementById('quoteModal');
+  var modalClose = document.getElementById('modalClose');
+  var summary = document.getElementById('summary');
+  var mailSend = document.getElementById('mailSend');
+  var lastFocus = null;
+  var lastSubject = '';
+  var lastBody = '';
+
+  function fieldState(input, valid) {
+    var wrap = input.closest('.field');
+    if (!wrap) return;
+    wrap.classList.toggle('invalid', !valid);
+  }
+  function validTel(v) {
+    var digits = (v || '').replace(/[^0-9]/g, '');
+    return digits.length >= 9 && digits.length <= 12;
+  }
+  function validEmail(v) {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test((v || '').trim());
+  }
+  function fmtCount(n) {
+    return n ? Number(n).toLocaleString('ko-KR') : '';
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var checks = [
+      [document.getElementById('startDate'), function (v) { return !!v; }],
+      [document.getElementById('fromPlace'), function (v) { return v.trim().length > 1; }],
+      [document.getElementById('toPlace'), function (v) { return v.trim().length > 1; }],
+      [document.getElementById('people'), function (v) { return !!v && Number(v) > 0; }],
+      [document.getElementById('tel'), validTel],
+      [document.getElementById('email'), validEmail]
+    ];
+    var firstBad = null;
+    checks.forEach(function (c) {
+      var el = c[0];
+      var ok = c[1](el.value);
+      fieldState(el, ok);
+      if (!ok && !firstBad) firstBad = el;
+    });
+    if (firstBad) { firstBad.focus(); return; }
+
+    var useType = form.querySelector('input[name="useType"]:checked').value;
+    var data = {
+      '이용 구분': useType,
+      '출발일': document.getElementById('startDate').value,
+      '출발지': document.getElementById('fromPlace').value.trim(),
+      '목적지': document.getElementById('toPlace').value.trim(),
+      '인원': fmtCount(document.getElementById('people').value) + '명',
+      '차량 대수': document.getElementById('buses').value ? fmtCount(document.getElementById('buses').value) + '대' : '미정',
+      '성함': document.getElementById('name').value.trim() || '미기재',
+      '연락처': document.getElementById('tel').value.trim(),
+      '회신 이메일': document.getElementById('email').value.trim(),
+      '문의 내용': document.getElementById('memo').value.trim() || '없음'
+    };
+
+    summary.innerHTML = '';
+    Object.keys(data).forEach(function (k) {
+      var row = document.createElement('div');
+      var dt = document.createElement('dt');
+      var dd = document.createElement('dd');
+      dt.textContent = k;
+      dd.textContent = data[k];
+      row.appendChild(dt);
+      row.appendChild(dd);
+      summary.appendChild(row);
+    });
+
+    var subject = '[홈페이지 견적 문의] ' + useType + ' · ' + data['출발일'] + ' · ' + data['출발지'] + ' → ' + data['목적지'];
+    var bodyLines = Object.keys(data).map(function (k) { return k + ' : ' + data[k]; });
+    bodyLines.push('', '위 내용으로 견적 문의드립니다. 감사합니다.');
+    lastSubject = subject;
+    lastBody = bodyLines.join('\n');
+    mailSend.href = 'mailto:mptour10@hanmail.net?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lastBody);
+
+    lastFocus = document.activeElement;
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    modalClose.focus();
+
+    /* 바로 메일 앱 실행 (팝업/앱 차단에 대비해 모달에서 다시 열기·복사 제공) */
+    window.setTimeout(function () { window.location.href = mailSend.href; }, 120);
+  });
+
+  /* clear invalid state as the user types */
+  form.querySelectorAll('input, textarea').forEach(function (el) {
+    el.addEventListener('input', function () {
+      var wrap = el.closest('.field');
+      if (wrap) wrap.classList.remove('invalid');
+    });
+  });
+
+  function closeModal() {
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
+  }
+  modalClose.addEventListener('click', closeModal);
+
+  var copyBtn = document.getElementById('copySummary');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var text = '제목 : ' + lastSubject + '\n\n' + lastBody;
+      function done() {
+        copyBtn.textContent = '복사했습니다';
+        window.setTimeout(function () { copyBtn.textContent = '내용 복사'; }, 1800);
+      }
+      function fallback() {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '-1000px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (err) {}
+        document.body.removeChild(ta);
+        done();
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else {
+        fallback();
+      }
+    });
+  }
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+  window.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && modal.classList.contains('is-open')) closeModal();
+    if (e.key === 'Tab' && modal.classList.contains('is-open')) {
+      var f = modal.querySelectorAll('a[href], button');
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+})();
+</script>
+
+<script>
+/* 차종 카드 → 차종 상세 모달 */
+(function () {
+  var VEHICLES = {
+    large: {
+      name: '45인승 대형 전세버스',
+      eyebrow: 'Vehicle Detail · 01',
+      title: '45인승 대형 전세버스',
+      lead: '단체 인원을 한 대로 모시는 대형 차량입니다. 2+2 배열과 名品 시트커버, 무늬 천장등으로 장거리 이동도 지루하지 않게 준비합니다.',
+      specs: [
+        ['MODEL', 'KIA 그랜버드 · 현대 유니버스'],
+        ['SEAT', '2+2 배열 · 45석'],
+        ['INSIDE', '名品 시트커버 · 무늬 천장등 · 우드 패턴 플로어'],
+        ['USE', '단체 전세 · 수학여행 · 장거리 투어']
+      ],
+      photos: [
+        { src: 'assets/vehicle-large-side.jpg', alt: '노을 빛 아래 나란히 선 명품고속관광 45인승 대형 전세버스 두 대' },
+        { src: 'assets/vehicle-large-front.jpg', alt: '명품고속관광 45인승 대형 전세버스 정면' },
+        { card: true, alt: '名品 시트커버와 2+2 배열, 무늬 천장등이 보이는 45인승 대형 전세버스 실내' }
+      ]
+    },
+    premium: {
+      name: '31인승 우등 리무진',
+      eyebrow: 'Vehicle Detail · 02',
+      title: '신형 그랜버드 실크로드 리무진 31인승 우등',
+      lead: 'VIP 의전과 소규모 인바운드 단체에 맞춘 우등 차량입니다. 2+1 배열로 좌석 사이 여유를 두고, 좌석마다 名品 자수 헤드레스트를 씌워 한 자리 한 자리를 편안하게 준비합니다.',
+      specs: [
+        ['MODEL', 'KIA 그랜버드 실크로드 리무진'],
+        ['SEAT', '2+1 우등 배열 · 31석'],
+        ['INSIDE', '名品 자수 헤드레스트 · 우드 패턴 플로어'],
+        ['USE', 'VIP 의전 · 소규모 인바운드 · 가족 행사']
+      ],
+      photos: [
+        { src: 'assets/vehicle-side.jpg', alt: '명품고속관광 31인승 우등 리무진 옆모습' },
+        { src: 'assets/vehicle-front.jpg', alt: '명품고속관광 31인승 우등 리무진 정면' },
+        { card: true, alt: '名品 자수가 새겨진 헤드레스트와 2+1 우등 배열이 보이는 31인승 우등 리무진 실내' }
+      ]
+    },
+    county: {
+      name: '현대 카운티 25인승',
+      eyebrow: 'Vehicle Detail · 03',
+      title: '현대 카운티 25인승 소형 버스',
+      lead: '소규모 단체와 근거리 이동에 맞춘 25인승 소형 버스입니다. 좁은 진입로와 단체 식당 앞에서도 무리 없이 접근하고, 인원이 적은 일정에는 차량 수를 줄여 합리적으로 준비합니다.',
+      specs: [
+        ['MODEL', '현대 카운티'],
+        ['SEAT', '2+2 배열 · 25석'],
+        ['INSIDE', '2+2 배열 · 대형 창 · 냉난방'],
+        ['USE', '소규모 단체 · 근거리 셔틀 · 가족 행사']
+      ],
+      photos: [
+        { src: 'assets/vehicle-county-side.jpg', alt: '명품고속관광 현대 카운티 25인승 소형 버스 옆모습' },
+        { card: true, alt: '명품고속관광 현대 카운티 25인승 소형 버스 정면' },
+        { src: 'assets/vehicle-county-in1.jpg', alt: '현대 카운티 25인승 실내, 앞에서 뒤쪽 좌석을 본 모습' },
+        { src: 'assets/vehicle-county-in2.jpg', alt: '현대 카운티 25인승 실내, 뒤에서 앞쪽을 본 모습' }
+      ]
+    },
+    solati: {
+      name: '현대 쏠라티 15인승',
+      eyebrow: 'Vehicle Detail · 04',
+      title: '현대 쏠라티 15인승 VIP 밴',
+      lead: '소수 인원을 위한 15인승 프라이빗 밴입니다. 승용차로는 어려운 인원과 짐을 한 대로 옮기면서, 단체버스보다 조용하고 가벼운 이동을 원하는 일정에 어울립니다.',
+      specs: [
+        ['MODEL', '현대 쏠라티'],
+        ['SEAT', '프리미엄 시트 · 15석'],
+        ['INSIDE', '개별 암레스트 · 넓은 좌석 간격 · 대형 창'],
+        ['USE', 'VIP 의전 · 프라이빗 투어 · 소규모 인바운드']
+      ],
+      photos: [
+        { card: true, alt: '명품고속관광 현대 쏠라티 15인승 VIP 밴 외관' },
+        { src: 'assets/vehicle-solati-interior.jpg', alt: '현대 쏠라티 15인승 실내, 크루즈선이 보이는 창가 좌석' }
+      ]
+    },
+    sprinter: {
+      name: '벤츠 스프린터 15인승 VIP',
+      eyebrow: 'Vehicle Detail · 05',
+      title: '메르세데스-벤츠 스프린터 15인승 VIP 리무진',
+      lead: '프리미엄 의전을 위한 벤츠 스프린터 15인승 리무진입니다. 외교·기업 VIP, 소규모 인바운드 일정에 격식 있는 차량으로 편성합니다.',
+      specs: [
+        ['MODEL', '메르세데스-벤츠 스프린터'],
+        ['SEAT', 'VIP 리무진 시트 · 15석'],
+        ['INSIDE', 'VIP 리무진 시트 · 개별 암레스트 · 독립 냉난방'],
+        ['USE', 'VIP 의전 · 기업 인센티브 · 프리미엄 인바운드']
+      ],
+      photos: [
+        { card: true, alt: '명품고속관광 메르세데스-벤츠 스프린터 15인승 VIP 리무진 옆모습' },
+        { src: 'assets/vehicle-sprinter-front.jpg', alt: '명품고속관광 메르세데스-벤츠 스프린터 15인승 VIP 리무진 정면' },
+        { src: 'assets/vehicle-sprinter-in1.jpg', alt: '벤츠 스프린터 15인승 VIP 리무진 실내, 앞에서 뒤쪽을 본 모습' },
+        { src: 'assets/vehicle-sprinter-in2.jpg', alt: '벤츠 스프린터 15인승 VIP 리무진 실내, 뒤에서 앞쪽을 본 모습' }
+      ]
+    },
+    shuttle: {
+      name: '크루즈 셔틀',
+      eyebrow: 'Vehicle Detail · 06',
+      title: '크루즈 셔틀',
+      lead: '터미널과 시내 주요 거점을 잇는 셔틀 운행입니다. 크루즈 입항 일정에 맞춰 대형 차량을 탄력적으로 편성하고, 정복 착용 승무원이 탑승해 안내합니다.',
+      specs: [
+        ['MODEL', '대형 전세버스 (그랜버드 · 유니버스 등)'],
+        ['SEAT', '입항 규모에 맞춰 편성'],
+        ['INSIDE', '名品 시트커버 · 2+2 배열 · 냉난방'],
+        ['USE', '터미널 · 시내 · 단거리 셔틀']
+      ],
+      photos: [
+        { src: 'assets/fleet.jpg', alt: '크루즈터미널 주차장에 나란히 도열한 명품고속관광 대형 버스와 승무원' },
+        { card: true, alt: '크루즈터미널에 도열한 명품고속관광 버스와 승무원, 크루즈 셔틀 운행 현장' }
+      ]
+    }
+  };
+
+  var modal = document.getElementById('vmodal');
+  if (!modal) return;
+  var box = modal.querySelector('.vmodal-box');
+  var closeBtn = document.getElementById('vmClose');
+  var main = document.getElementById('vmMain');
+  var thumbs = document.getElementById('vmThumbs');
+  var eyebrowEl = document.getElementById('vmEyebrow');
+  var titleEl = document.getElementById('vmTitle');
+  var leadEl = document.getElementById('vmLead');
+  var specsEl = document.getElementById('vmSpecs');
+  var quoteLink = document.getElementById('vmQuote');
+  var lastFocus = null;
+
+  function srcOf(photo) {
+    if (photo.card) return modal.getAttribute('data-card-src') || '';
+    return photo.src;
+  }
+
+  function specsHTML(specs) {
+    return specs.map(function (s) {
+      return '<div><dt>' + s[0] + '</dt><dd>' + s[1] + '</dd></div>';
+    }).join('');
+  }
+
+  function setActive(btn) {
+    var all = thumbs.querySelectorAll('.vm-thumb');
+    for (var i = 0; i < all.length; i++) all[i].classList.remove('is-active');
+    btn.classList.add('is-active');
+  }
+
+  function open(key, card) {
+    var v = VEHICLES[key];
+    if (!v) return;
+    var cardImg = card.querySelector('.vehicle-media img');
+    modal.setAttribute('data-card-src', cardImg ? cardImg.getAttribute('src') : '');
+
+    eyebrowEl.textContent = v.eyebrow;
+    titleEl.textContent = v.title;
+    leadEl.textContent = v.lead;
+    specsEl.innerHTML = specsHTML(v.specs);
+    thumbs.innerHTML = '';
+    thumbs.classList.toggle('vm-thumbs--4', v.photos.length === 4);
+
+    v.photos.forEach(function (photo, i) {
+      var src = srcOf(photo);
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'vm-thumb' + (i === 0 ? ' is-active' : '');
+      btn.setAttribute('aria-label', photo.alt);
+      var im = document.createElement('img');
+      im.src = src;
+      im.alt = photo.alt;
+      im.loading = 'lazy';
+      btn.appendChild(im);
+      btn.addEventListener('click', function () {
+        main.src = src;
+        main.alt = photo.alt;
+        setActive(btn);
+      });
+      thumbs.appendChild(btn);
+      if (i === 0) {
+        main.src = src;
+        main.alt = photo.alt;
+      }
+    });
+
+    lastFocus = document.activeElement;
+    modal.classList.add('is-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('vmodal-open');
+    box.scrollTop = 0;
+    closeBtn.focus();
+  }
+
+  function close() {
+    modal.classList.remove('is-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('vmodal-open');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('.vehicle[data-vehicle]'), function (card) {
+    card.addEventListener('click', function () {
+      open(card.getAttribute('data-vehicle'), card);
+    });
+  });
+
+  closeBtn.addEventListener('click', close);
+  quoteLink.addEventListener('click', function () { close(); });
+  modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
+
+  window.addEventListener('keydown', function (e) {
+    if (!modal.classList.contains('is-open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'Tab') {
+      var f = modal.querySelectorAll('a[href], button');
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+})();
+</script>
+</body>
+</html>
