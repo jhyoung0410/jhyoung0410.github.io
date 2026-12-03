@@ -53,9 +53,11 @@ python3 -m http.server 8000
 - 헤더·푸터의 한글 상호와 영문 상호는 자간(`letter-spacing`)으로 가로 폭을 맞춰 두었습니다.
   글자 크기나 폰트를 바꾸면 두 줄의 폭이 다시 어긋나므로 `.brand-name`/`.brand-en`,
   `.footer-brand strong`/`em`의 자간을 함께 조정해 주세요.
-- 견적 폼은 서버 없이 동작합니다. 제출하면 문의자 이메일을 포함한 내용을 확인 모달로 보여 주고,
-  곧바로 `mailto:mptour10@hanmail.net`(제목·본문 자동 작성)을 실행합니다. 메일 앱이 열리지 않는 환경을 위해
-  모달의 `메일 앱 다시 열기`·`내용 복사` 버튼을 함께 제공합니다.
+- 견적 폼은 서버 없이 동작합니다. 제출하면 FormSubmit(`https://formsubmit.co/ajax/mptour10@hanmail.net`)으로
+  내용을 JSON POST로 바로 보내므로 문의자가 메일 앱을 열 필요가 없습니다. 필드는 name·email·phone·vehicle·
+  date(출발일)·end_date(도착일)·people·route·message 이고, `email`은 메일의 Reply-To(회신 주소)로 쓰입니다.
+  도착일은 선택 입력이며 비우면 당일 일정으로 봅니다. 전송 성공/실패는 `#resultOk`·`#resultFail` 모달로 안내합니다.
+  * FormSubmit은 첫 제출 때 mptour10@hanmail.net 으로 활성화 확인 메일을 보내고, 그 링크를 눌러야 이후 접수분이 메일함에 도착합니다.
 - 사진을 바꿀 때는 `assets/`에 같은 이름으로 넣으면 됩니다.
   (`hero-desktop.jpg` 2000×1125, `hero-mobile.jpg` 1100×1467, `mice-dawn.jpg`(크루즈 섹션 4:3), `fleet.jpg`, `g1.jpg`·`g3.jpg` 3:2,
   `inbound.jpg`, `inbound-band.jpg`, `cruise-dawn.jpg`(MICE 섹션), `safety.jpg`, `briefing.jpg` 3:4,
