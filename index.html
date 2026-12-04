@@ -163,14 +163,55 @@ body.menu-open .nav-toggle span:nth-child(3){transform:translateY(-6px) rotate(-
 
 /* ---------- hero ---------- */
 .hero{position:relative;min-height:clamp(660px,100svh,980px);display:flex;align-items:flex-end;overflow:hidden;background:var(--navy-950)}
-.hero-media{position:absolute;inset:0}
-.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 60%;filter:brightness(1.14) contrast(1.02) saturate(1.04);transform:scale(1.04);animation:heroZoom 18s var(--ease) forwards}
-@keyframes heroZoom{to{transform:scale(1)}}
+/* 2장 교차 슬라이드 · 드론이 훑고 지나가는 카메라 무빙 (장면당 6초) */
+.hero-media{position:absolute;inset:0;overflow:hidden;will-change:transform}
+.hero-slide{position:absolute;inset:0;opacity:0;transform:translate3d(3.6%,0,0) scale(1.012);filter:blur(7px) brightness(1.045);transition:opacity 1.05s ease,transform 1.15s cubic-bezier(.19,.62,.28,1),filter 1.05s ease;will-change:opacity,transform,filter;backface-visibility:hidden}
+.hero-slide.is-active{opacity:1;transform:none;filter:none;z-index:1}
+.hero-slide.is-past{opacity:0;transform:translate3d(-3.6%,0,0) scale(1.012);filter:blur(7px) brightness(1.045)}
+.hero-slide img{width:100%;height:100%;object-fit:cover;object-position:center 60%;filter:brightness(1.14) contrast(1.02) saturate(1.04);will-change:transform;transform:scale(1.16)}
+.hero-slide--a img{animation:heroPanA 12s ease-in-out infinite}
+.hero-slide--b img{animation:heroPanB 12s ease-in-out infinite;animation-delay:-6s}
+/* 켄번즈: 보이는 5.5초 동안 화면을 가로질러 훑으며 줌인, 숨은 동안 천천히 되돌아온다 */
+@keyframes heroPanA{
+  0%{transform:scale(1.16) translate3d(-3.4%,-1.4%,0)}
+  46%{transform:scale(1.32) translate3d(3.6%,1.6%,0)}
+  56%{transform:scale(1.33) translate3d(4%,1.8%,0)}
+  100%{transform:scale(1.17) translate3d(-3.2%,-1.2%,0)}
+}
+@keyframes heroPanB{
+  0%{transform:scale(1.14) translate3d(3.6%,1.2%,0)}
+  46%{transform:scale(1.30) translate3d(-3.6%,-1.4%,0)}
+  56%{transform:scale(1.31) translate3d(-4%,-1.6%,0)}
+  100%{transform:scale(1.15) translate3d(3.4%,1%,0)}
+}
+@media (min-width:861px){
+  /* 데스크톱: 벡스코 광장은 아래쪽에 버스 대열이 몰려 있어 하단을 고정하고 가로로 훑는다 */
+  .hero-slide--b img{transform-origin:50% 100%;animation-name:heroPanBdesk}
+}
+@keyframes heroPanBdesk{
+  0%{transform:scale(1.30) translate3d(3.2%,0,0)}
+  46%{transform:scale(1.42) translate3d(-3.2%,0,0)}
+  56%{transform:scale(1.43) translate3d(-3.6%,0,0)}
+  100%{transform:scale(1.31) translate3d(3%,0,0)}
+}
+/* 우측 하단 01 / 02 진행 바 */
+.hero-player{position:absolute;z-index:3;right:clamp(20px,4.4vw,60px);bottom:clamp(150px,17vh,190px);display:flex;align-items:center;gap:9px;padding:9px 15px;border-radius:999px;background:rgba(5,15,29,.36);backdrop-filter:blur(9px) saturate(130%);-webkit-backdrop-filter:blur(9px) saturate(130%);border:1px solid rgba(255,255,255,.16);opacity:0;animation:rise .9s var(--ease) .9s forwards}
+.hp-item{display:flex;align-items:center;gap:8px;border:0;background:none;padding:2px 0;color:rgba(255,255,255,.55);font:inherit;cursor:pointer;transition:color .35s var(--ease)}
+.hp-item:hover,.hp-item:focus-visible{color:#fff;outline:none}
+.hp-num{font-size:.6875rem;font-weight:600;letter-spacing:.16em;font-variant-numeric:tabular-nums}
+.hp-track{position:relative;display:block;width:clamp(30px,3.4vw,52px);height:2px;background:rgba(255,255,255,.26);border-radius:2px;overflow:hidden}
+.hp-fill{position:absolute;inset:0;background:linear-gradient(90deg,var(--gold-300,#e9d5a9),var(--gold-500,#c6a15b));transform:scaleX(0);transform-origin:left center;transition:none}
+.hp-item.is-past .hp-fill{transform:scaleX(1);opacity:.55}
+.hp-item.is-active{color:#fff}
+.hp-item.is-active .hp-fill{transform:scaleX(1);opacity:1;transition:transform 6s linear}
+.hp-sep{font-size:.6875rem;color:rgba(255,255,255,.34);letter-spacing:.1em}
+/* 모바일에서는 문구 아래 우측에 붙는 인라인 진행 바 */
+.hero-player--inline{display:none}
 .hero-media::after{
-  content:"";position:absolute;inset:0;
+  content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
   background:
     linear-gradient(90deg,rgba(5,15,29,.95) 0%,rgba(5,15,29,.86) 34%,rgba(5,15,29,.55) 62%,rgba(5,15,29,.42) 100%),
-    linear-gradient(180deg,rgba(5,15,29,.78) 0%,rgba(5,15,29,.1) 30%,rgba(5,15,29,.2) 62%,rgba(5,15,29,.8) 100%);
+    linear-gradient(180deg,rgba(5,15,29,.78) 0%,rgba(5,15,29,.1) 30%,rgba(5,15,29,.26) 58%,rgba(5,15,29,.9) 100%);
 }
 .hero-inner{position:relative;z-index:2;width:100%;padding:150px 0 58px}
 .hero-copy{max-width:760px;color:#fff}
@@ -703,11 +744,17 @@ body.vmodal-open{overflow:hidden}
 .modal-note{order:3;margin-top:16px;font-size:.75rem;color:var(--muted);line-height:1.7}
 
 /* ---------- reveal ---------- */
-.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.reveal.in{opacity:1;transform:none}
+.reveal{opacity:0;transform:translate3d(0,40px,0) scale(.988);filter:blur(4px);transition:opacity 1.05s cubic-bezier(.16,.84,.3,1),transform 1.05s cubic-bezier(.16,.84,.3,1),filter .95s ease}
+.reveal.in{opacity:1;transform:none;filter:none}
 .reveal.d1{transition-delay:.08s}
 .reveal.d2{transition-delay:.16s}
 .reveal.d3{transition-delay:.24s}
+.reveal.d4{transition-delay:.32s}
+.reveal.d5{transition-delay:.4s}
+.reveal.d6{transition-delay:.48s}
+/* 사진은 살짝 당겨졌다가 제자리로 오며 장면에 깊이를 준다 */
+.about-figure.reveal img,.cruise-figure.reveal img,.inbound-band.reveal img,.safety-figure.reveal img,.mice.reveal .mice-media img{transform:scale(1.075);transition:transform 1.5s cubic-bezier(.16,.84,.3,1)}
+.about-figure.reveal.in img,.cruise-figure.reveal.in img,.inbound-band.reveal.in img,.safety-figure.reveal.in img,.mice.reveal.in .mice-media img{transform:none}
 
 /* ---------- responsive ---------- */
 @media (max-width:1080px){
@@ -748,7 +795,12 @@ body.vmodal-open{overflow:hidden}
   .nav-toggle{display:block}
   .header-cta{display:none}
   .hero{min-height:100svh;align-items:flex-start}
-  .hero-media img{object-position:center 72%}
+  .hero-slide--a img{object-position:center 72%}
+  .hero-slide--b img{object-position:45% 76%}
+  .hero-player--float{display:none}
+  .hero-player--inline{display:flex;position:static;width:max-content;margin:16px 0 0 auto;padding:8px 13px;gap:8px;background:rgba(5,15,29,.44)}
+  .hp-track{width:34px}
+  .hero-facts{margin-top:26px}
   .hero-copy .eyebrow{letter-spacing:.16em;font-size:.6rem;line-height:1.6}
   /* .wrap의 padding 규칙보다 우선하도록 특이도를 올리고, 내용이 길어도 위로 잘리지 않게 한다 */
   .hero .hero-inner{margin-top:auto;padding:132px 20px 44px}
@@ -796,7 +848,11 @@ body.vmodal-open{overflow:hidden}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
-  .reveal{opacity:1;transform:none}
+  .reveal{opacity:1;transform:none;filter:none}
+  .hero-slide{transition:none;opacity:0;filter:none;transform:none}
+  .hero-slide.is-active{opacity:1}
+  .hero-slide img{transform:scale(1.04)!important}
+  .hp-item.is-active .hp-fill{transition:none;transform:scaleX(1)}
   .hero-copy .eyebrow,.hero h1,.hero-lead,.hero-actions,.hero-trust,.hero-facts{opacity:1;transform:none}
 }
 </style>
@@ -835,10 +891,15 @@ body.vmodal-open{overflow:hidden}
 
 <!-- HERO -->
 <section class="hero" id="home">
-  <picture class="hero-media">
-    <source media="(max-width:860px)" srcset="assets/hero-mobile.jpg">
-    <img src="assets/hero-desktop.jpg" alt="부산 크루즈터미널에서 일출을 배경으로 도열한 명품고속관광 버스 대열과 크루즈선" fetchpriority="high">
-  </picture>
+  <div class="hero-media">
+    <picture class="hero-slide hero-slide--a is-active">
+      <source media="(max-width:860px)" srcset="assets/hero-mobile.jpg">
+      <img src="assets/hero-desktop.jpg" alt="부산 크루즈터미널에서 일출을 배경으로 도열한 명품고속관광 버스 대열과 크루즈선" fetchpriority="high">
+    </picture>
+    <picture class="hero-slide hero-slide--b">
+      <img src="assets/bexco-plaza-fleet.jpg" alt="벡스코 광장에 도열한 명품고속관광 버스 대열과 벡스코 전경">
+    </picture>
+  </div>
   <div class="wrap hero-inner">
     <div class="hero-copy">
       <span class="eyebrow">BUSAN PREMIUM CHARTER · CRUISE &amp; INBOUND</span>
@@ -863,6 +924,11 @@ body.vmodal-open{overflow:hidden}
         <span>부산광역시 정식 등록 전세버스운송사업</span>
         <span>전용 차고지 보유</span>
       </p>
+      <div class="hero-player hero-player--inline" role="group" aria-label="메인 사진 선택">
+        <button class="hp-item is-active" type="button" data-slide="0" aria-label="01번 장면 · 크루즈터미널 버스 대열"><span class="hp-num">01</span><span class="hp-track"><i class="hp-fill"></i></span></button>
+        <span class="hp-sep" aria-hidden="true">/</span>
+        <button class="hp-item" type="button" data-slide="1" aria-label="02번 장면 · 벡스코 광장 버스 대열"><span class="hp-num">02</span><span class="hp-track"><i class="hp-fill"></i></span></button>
+      </div>
     </div>
     <dl class="hero-facts">
       <div><dt>FLEET</dt><dd>45·31·25·15인승 · 5종 보유</dd></div>
@@ -870,6 +936,11 @@ body.vmodal-open{overflow:hidden}
       <div><dt>CONTROL</dt><dd>실시간 차량 관제 운행</dd></div>
       <div><dt>SERVICE</dt><dd>정복 착용 전담 승무원</dd></div>
     </dl>
+  </div>
+  <div class="hero-player hero-player--float" role="group" aria-label="메인 사진 선택">
+    <button class="hp-item is-active" type="button" data-slide="0" aria-label="01번 장면 · 크루즈터미널 버스 대열"><span class="hp-num">01</span><span class="hp-track"><i class="hp-fill"></i></span></button>
+    <span class="hp-sep" aria-hidden="true">/</span>
+    <button class="hp-item" type="button" data-slide="1" aria-label="02번 장면 · 벡스코 광장 버스 대열"><span class="hp-num">02</span><span class="hp-track"><i class="hp-fill"></i></span></button>
   </div>
 </section>
 
@@ -1598,6 +1669,90 @@ body.vmodal-open{overflow:hidden}
     </div>
   </div>
 </div>
+
+<script>
+/* 메인 2장 교차 슬라이드 · 01/02 진행 바 · 스크롤 모션 */
+(function () {
+  var hero = document.getElementById('home');
+  if (!hero) return;
+  var slides = Array.prototype.slice.call(hero.querySelectorAll('.hero-slide'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.hp-item'));
+  var media = hero.querySelector('.hero-media');
+  var DUR = 6000, idx = 0, timer = null;
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+  function paint() {
+    slides.forEach(function (s, i) {
+      s.classList.toggle('is-active', i === idx);
+      s.classList.toggle('is-past', i !== idx);
+    });
+    items.forEach(function (b) {
+      var n = parseInt(b.getAttribute('data-slide'), 10);
+      b.classList.toggle('is-active', n === idx);
+      b.classList.toggle('is-past', n !== idx && n < idx);
+      b.setAttribute('aria-current', n === idx ? 'true' : 'false');
+      var fill = b.querySelector('.hp-fill');
+      if (!fill) return;
+      if (n === idx) { /* 진행 바를 0에서 다시 채워 클릭·자동 전환 모두 같은 리듬으로 */
+        fill.style.transition = 'none';
+        fill.style.transform = 'scaleX(0)';
+        void fill.offsetWidth;
+        fill.style.transition = '';
+        fill.style.transform = '';
+      }
+    });
+  }
+
+  function schedule() {
+    clearTimeout(timer);
+    if (reduce.matches) return;
+    timer = setTimeout(function () { go(idx + 1); }, DUR);
+  }
+
+  function go(next) {
+    idx = (next + slides.length) % slides.length;
+    paint();
+    schedule();
+  }
+
+  items.forEach(function (b) {
+    b.addEventListener('click', function () { go(parseInt(b.getAttribute('data-slide'), 10)); });
+  });
+  hero.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { go(idx + 1); }
+    if (e.key === 'ArrowLeft') { go(idx - 1); }
+  });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) clearTimeout(timer); else schedule();
+  });
+  reduce.addEventListener && reduce.addEventListener('change', schedule);
+
+  paint();
+  schedule();
+
+  /* 스크롤에 따른 히어로 미세 패럴랙스 */
+  var ticking = false;
+  function parallax() {
+    ticking = false;
+    if (!media || reduce.matches) return;
+    var y = window.scrollY || window.pageYOffset;
+    if (y > window.innerHeight * 1.2) return;
+    media.style.transform = 'translate3d(0,' + (y * 0.16).toFixed(1) + 'px,0) scale(1.01)';
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(parallax); }
+  }, { passive: true });
+
+  /* 카드 묶음은 순서대로 살짝 늦게 떠오르게 */
+  var revealEls = hero.parentNode.querySelectorAll('.reveal');
+  Array.prototype.forEach.call(revealEls, function (el) {
+    if (el.className.match(/\bd[1-6]\b/)) return;
+    var sibs = Array.prototype.filter.call(el.parentNode.children, function (c) { return c.classList && c.classList.contains('reveal'); });
+    var i = sibs.indexOf(el);
+    if (i > 0) el.style.transitionDelay = Math.min(i * 0.07, 0.35).toFixed(2) + 's';
+  });
+})();
+</script>
 
 <script>
 (function () {
