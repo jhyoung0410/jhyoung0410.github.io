@@ -320,6 +320,16 @@ body.menu-open .nav-toggle span:nth-child(3){transform:translateY(-6px) rotate(-
 .pillar dt{font-size:.75rem;font-weight:700;letter-spacing:.2em;color:var(--gold-600);padding-top:4px;min-width:64px}
 .pillar h3{font-size:1.0625rem;font-weight:700;letter-spacing:-.02em}
 .pillar p{margin-top:6px;color:var(--muted);font-size:.9375rem;line-height:1.8}
+.about-history{margin-top:clamp(54px,6vw,80px);padding-top:clamp(42px,5vw,58px);border-top:1px solid var(--line)}
+.about-history-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.about-history-head h3{margin-top:8px;font-size:clamp(1.35rem,2.4vw,1.75rem);font-weight:700;letter-spacing:-.025em;color:var(--ink)}
+.about-history-sub{font-size:.875rem;color:var(--muted)}
+.history-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0 48px;border-top:1px solid var(--line)}
+.history-item{display:grid;grid-template-columns:76px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.history-year{font-size:.8125rem;font-weight:700;letter-spacing:.08em;color:var(--gold-600);font-variant-numeric:tabular-nums}
+.history-text{font-size:.9375rem;color:var(--ink);line-height:1.6}
+.history-item--accent{background:#FAF8F3;box-shadow:-12px 0 0 #FAF8F3}
+.history-item--accent .history-text{font-weight:600}
 
 /* ---------- cruise ---------- */
 .cruise{overflow:hidden}
@@ -818,6 +828,8 @@ body.vmodal-open{overflow:hidden}
   .about-facts{grid-template-columns:1fr}
   .about-facts div,.about-facts div+div{padding:18px 0;border-left:0}
   .about-facts div+div{border-top:1px solid var(--line)}
+  .history-grid{grid-template-columns:1fr}
+  .history-item{grid-template-columns:68px 1fr;gap:14px;padding:14px 0}
   .process{grid-template-columns:repeat(2,1fr);gap:18px 20px}
   .field-row{grid-template-columns:1fr}
   .pills{grid-template-columns:1fr 1fr;gap:8px}
@@ -997,6 +1009,34 @@ body.vmodal-open{overflow:hidden}
       <div><dt>GARAGE</dt><dd>사하구 장림동 1,819㎡ 전용 차고지</dd></div>
       <div><dt>FLEET</dt><dd>45·31·25·16·<span class="nw">16인승(VIP)</span> <span class="nw">· 5종 보유</span></dd></div>
     </dl>
+
+    <div class="about-history reveal" id="history">
+      <div class="about-history-head">
+        <div>
+          <span class="eyebrow">History</span>
+          <h3>주요 연혁</h3>
+        </div>
+        <p class="about-history-sub">2002년 여객자동차운송사업 취득 이후 이어온 발자취</p>
+      </div>
+      <ol class="history-grid">
+        <li class="history-item"><span class="history-year">2002.05</span><span class="history-text">여객자동차운송사업 취득</span></li>
+        <li class="history-item"><span class="history-year">2013.05</span><span class="history-text">㈜명품고속관광 상호 변경</span></li>
+        <li class="history-item"><span class="history-year">2013.07</span><span class="history-text">웨스틴조선호텔 업무 협약</span></li>
+        <li class="history-item"><span class="history-year">2013.09</span><span class="history-text">초 · 중 · 고 단체여행 사업 선정</span></li>
+        <li class="history-item"><span class="history-year">2013.11</span><span class="history-text">거제 한화오션 업무 협약</span></li>
+        <li class="history-item"><span class="history-year">2014.01</span><span class="history-text">국내여행사업 등록 (관광)</span></li>
+        <li class="history-item"><span class="history-year">2014.04</span><span class="history-text">초 · 중 · 고교 체험학습 사업자 선정</span></li>
+        <li class="history-item"><span class="history-year">2014.04</span><span class="history-text">부산 사하경찰서 업무 협약</span></li>
+        <li class="history-item"><span class="history-year">2014.04</span><span class="history-text">해외관광객 국내수송 사업</span></li>
+        <li class="history-item"><span class="history-year">2016.09</span><span class="history-text">천일고속정비 업무 협약</span></li>
+        <li class="history-item"><span class="history-year">2017.07</span><span class="history-text">사상구 복지버스 지원 협약</span></li>
+        <li class="history-item"><span class="history-year">2017</span><span class="history-text">교통안전 우수업체 선정</span></li>
+        <li class="history-item"><span class="history-year">2018</span><span class="history-text">부산 사상구 소외계층 나눔버스 지원</span></li>
+        <li class="history-item"><span class="history-year">2018</span><span class="history-text">부산 사상구 무료복지버스 감사패 수상</span></li>
+        <li class="history-item history-item--accent"><span class="history-year">2024</span><span class="history-text">전세버스 교통안전정보 공시 항목 평가 1등급 업체 선정</span></li>
+        <li class="history-item history-item--accent"><span class="history-year">2026</span><span class="history-text">로얄캐리비안 · 아도라(중국) 등 해외 크루즈 선사 전세버스 용역 계약</span></li>
+      </ol>
+    </div>
   </div>
 </section>
 
