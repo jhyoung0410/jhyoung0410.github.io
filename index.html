@@ -232,6 +232,44 @@ body.menu-open .nav-toggle span:nth-child(3){transform:translateY(-6px) rotate(-
   background:linear-gradient(100deg,var(--gold-200) 0%,var(--gold-400) 42%,var(--gold-600) 100%);
   -webkit-background-clip:text;background-clip:text;color:transparent;
 }
+.h1-stage{display:grid;align-items:center}
+.h1-ko,.h1-en{
+  grid-area:1/1;
+  transition:opacity .65s var(--ease),transform .65s var(--ease);
+}
+.h1-en{
+  display:inline-flex;flex-wrap:nowrap;align-items:baseline;white-space:nowrap;
+  font-size:clamp(1.75rem,4.6vw,3.75rem);line-height:1.22;letter-spacing:-.02em;
+  opacity:0;transform:translateY(8px);pointer-events:none;
+}
+.h1-stage[data-phase="0"] .h1-ko{opacity:1;transform:none}
+.h1-stage[data-phase="0"] .h1-en{opacity:0;transform:translateY(8px)}
+.h1-stage:not([data-phase="0"]) .h1-ko{opacity:0;transform:translateY(-8px);pointer-events:none}
+.h1-stage:not([data-phase="0"]) .h1-en{opacity:1;transform:none;pointer-events:auto}
+.h1-en .mp-key{
+  display:inline-block;color:#fff;font-weight:800;font-size:1em;line-height:1;
+  transition:color .55s var(--ease),text-shadow .55s var(--ease),font-size .55s var(--ease),letter-spacing .55s var(--ease);
+}
+.h1-en .mp-tail{
+  display:inline-block;overflow:hidden;white-space:nowrap;vertical-align:baseline;
+  max-width:0;opacity:0;color:rgba(255,255,255,.94);font-weight:600;
+  transition:max-width .75s var(--ease),opacity .5s var(--ease),color .55s var(--ease);
+}
+.h1-stage[data-phase="1"] .mp-tail--a,
+.h1-stage[data-phase="1"] .mp-tail--c{max-width:20ch;opacity:1}
+.h1-stage[data-phase="2"] .mp-tail--a,
+.h1-stage[data-phase="2"] .mp-tail--c{max-width:20ch;opacity:.32}
+.h1-stage[data-phase="2"] .mp-key,
+.h1-stage[data-phase="4"] .mp-key{
+  color:#e5b54f;font-size:1.28em;
+  text-shadow:0 0 24px rgba(218,165,62,.78),0 2px 10px rgba(0,0,0,.55);
+}
+.h1-stage[data-phase="3"] .mp-key{
+  color:#e5b54f;font-size:1.42em;letter-spacing:.08em;
+  text-shadow:0 0 28px rgba(218,165,62,.88),0 2px 12px rgba(0,0,0,.6);
+}
+.h1-stage[data-phase="4"] .mp-tail--b,
+.h1-stage[data-phase="4"] .mp-tail--d{max-width:12ch;opacity:1;color:rgba(233,238,245,.88)}
 .hero-lead{
   margin-top:26px;max-width:600px;font-size:clamp(.9375rem,1.5vw,1.0625rem);line-height:1.9;
   color:rgba(233,238,245,.82);opacity:0;animation:rise 1s var(--ease) .4s forwards;
@@ -916,7 +954,7 @@ body.vmodal-open{overflow:hidden}
   <div class="wrap hero-inner">
     <div class="hero-copy">
       <span class="eyebrow">BUSAN PREMIUM CHARTER · CRUISE &amp; INBOUND</span>
-      <h1><span class="h1-kicker">크루즈 · 인바운드 · 단체행사,</span>품격 있는 <span class="accent">이동</span>의 시작</h1>
+      <h1><span class="h1-kicker">크루즈 · 인바운드 · 단체행사,</span><span class="h1-stage" id="heroH1Stage" data-phase="0"><span class="h1-ko">품격 있는 <span class="accent">이동</span>의 시작</span><span class="h1-en" aria-hidden="true"><span class="mp-key">M</span><span class="mp-tail mp-tail--a">YUNG&nbsp;</span><span class="mp-tail mp-tail--b">OVING&nbsp;</span><span class="mp-key">P</span><span class="mp-tail mp-tail--c">OOM</span><span class="mp-tail mp-tail--d">RESTIGE</span></span></span></h1>
       <p class="hero-lead">
         김해공항과 부산역, 국제여객·크루즈터미널에서 시작하는 인바운드 행사부터
         기업·단체 전세와 크루즈터미널 대규모 배차까지. 45인승 대형·우등 버스와
@@ -2304,6 +2342,26 @@ body.vmodal-open{overflow:hidden}
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
+})();
+(function () {
+  var el = document.getElementById('heroH1Stage');
+  if (!el) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var steps = [
+    ['0', 2600],
+    ['1', 1600],
+    ['2', 1100],
+    ['3', 800],
+    ['4', 3200],
+    ['3', 650]
+  ];
+  var idx = 0;
+  function next() {
+    idx = (idx + 1) % steps.length;
+    el.setAttribute('data-phase', steps[idx][0]);
+    setTimeout(next, steps[idx][1]);
+  }
+  setTimeout(next, steps[0][1]);
 })();
 </script>
 </body>
