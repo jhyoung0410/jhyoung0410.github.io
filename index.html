@@ -235,16 +235,16 @@ body.menu-open .nav-toggle span:nth-child(3){transform:translateY(-6px) rotate(-
 .h1-stage{display:grid;align-items:center}
 .h1-ko,.h1-en{
   grid-area:1/1;
-  transition:opacity .65s var(--ease),transform .65s var(--ease);
+  transition:opacity .95s var(--ease),transform .95s var(--ease);
 }
 .h1-en{
   display:inline-flex;flex-wrap:nowrap;align-items:baseline;white-space:nowrap;
   font-size:clamp(1.75rem,4.6vw,3.75rem);line-height:1.22;letter-spacing:-.02em;
-  opacity:0;transform:translateY(8px);pointer-events:none;
+  opacity:0;transform:translateY(5px);pointer-events:none;
 }
 .h1-stage[data-phase="0"] .h1-ko{opacity:1;transform:none}
-.h1-stage[data-phase="0"] .h1-en{opacity:0;transform:translateY(8px)}
-.h1-stage:not([data-phase="0"]) .h1-ko{opacity:0;transform:translateY(-8px);pointer-events:none}
+.h1-stage[data-phase="0"] .h1-en{opacity:0;transform:translateY(5px)}
+.h1-stage:not([data-phase="0"]) .h1-ko{opacity:0;transform:translateY(-5px);pointer-events:none}
 .h1-stage:not([data-phase="0"]) .h1-en{opacity:1;transform:none;pointer-events:auto}
 .h1-en .mp-key{
   display:inline-block;color:#fff;font-weight:800;font-size:1em;line-height:1;
@@ -2351,9 +2351,8 @@ body.vmodal-open{overflow:hidden}
     ['0', 2600],
     ['1', 1600],
     ['2', 1100],
-    ['3', 800],
-    ['4', 3200],
-    ['3', 650]
+    ['3', 850],
+    ['4', 3200]
   ];
   var idx = 0;
   function next() {
