@@ -134,13 +134,15 @@ ul{margin:0}
 .nav{display:flex;align-items:center;gap:38px}
 .nav a{
   position:relative;font-size:.9375rem;font-weight:500;color:rgba(255,255,255,.86);
-  padding:6px 0;transition:color .3s;
+  padding:6px 0;transition:color .3s;white-space:nowrap;
 }
 .nav a::after{
   content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--gold-400);
   transition:width .35s var(--ease);
 }
 .nav a:hover,.nav a.is-active{color:#fff}
+.nav a.nav-blog{color:var(--gold-400)}
+.nav a.nav-blog:hover{color:var(--gold-200)}
 .nav a:hover::after,.nav a.is-active::after{width:100%}
 .header-cta{
   display:inline-flex;align-items:center;gap:10px;
@@ -812,9 +814,18 @@ body.vmodal-open{overflow:hidden}
 .about-figure.reveal.in img,.cruise-figure.reveal.in img,.inbound-band.reveal.in img,.safety-figure.reveal.in img,.mice.reveal.in .mice-media img{transform:none}
 
 /* ---------- responsive ---------- */
-@media (max-width:1080px){
+@media (max-width:1180px){
   .nav{gap:26px}
+  .nav a{font-size:.875rem}
   .header-cta{padding:10px 16px;font-size:.8125rem}
+}
+@media (max-width:1080px){
+  .nav{gap:18px}
+  .nav a{font-size:.8125rem}
+  .header-inner{gap:16px}
+  .brand-name{font-size:.95rem;letter-spacing:.18em}
+  .brand-en{letter-spacing:.06em}
+  .header-cta{padding:9px 12px;font-size:.78rem}
   .cruise-list{grid-template-columns:repeat(2,1fr)}
   .fleet-grid{grid-template-columns:repeat(2,1fr)}
   .gateway{grid-template-columns:repeat(2,1fr)}
@@ -835,6 +846,10 @@ body.vmodal-open{overflow:hidden}
   .map-grid{grid-template-columns:1fr}
   .map-frame{min-height:320px;border-left:0;border-top:1px solid var(--line)}
   .map-shot{min-height:320px}
+}
+@media (max-width:920px){
+  .nav{gap:12px}
+  .nav a{font-size:.75rem}
 }
 @media (max-width:860px){
   /* 헤더가 투명해 히어로 문구와 겹치는 문제 방지 */
@@ -1134,6 +1149,7 @@ body.vmodal-open{overflow:hidden}
       <a href="#charter">일반·학교·통근</a>
       <a href="#fleet">보유차량·서비스</a>
       <a href="#quote">견적문의</a>
+      <a class="nav-blog" href="https://blog.naver.com/mptour-10" target="_blank" rel="noopener noreferrer">블로그 ↗</a>
     </nav>
     <a class="header-cta" href="tel:0519211010">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.2a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>
@@ -1780,6 +1796,7 @@ body.vmodal-open{overflow:hidden}
           <div><dt>FAX</dt><dd>051-313-8313</dd></div>
           <div><dt>E-MAIL</dt><dd><a href="mailto:mptour10@hanmail.net">mptour10@hanmail.net</a></dd></div>
           <div><dt>ADDR</dt><dd>부산광역시 사상구 새벽로 218, 203호</dd></div>
+          <div><dt>BLOG</dt><dd><a href="https://blog.naver.com/mptour-10" target="_blank" rel="noopener noreferrer" style="color:var(--gold-400)">공식 블로그 바로가기 ↗</a></dd></div>
         </dl>
         <p class="contact-person">
           행사 물량과 일정을 말씀해 주시면 배차 계획안을 함께 준비합니다.
@@ -1861,6 +1878,7 @@ body.vmodal-open{overflow:hidden}
           <li><a href="#charter">일반·학교·통근</a></li>
           <li><a href="#fleet">보유차량·서비스</a></li>
           <li><a href="#quote">견적문의</a></li>
+          <li><a href="https://blog.naver.com/mptour-10" target="_blank" rel="noopener noreferrer">공식 블로그 ↗</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -1870,6 +1888,7 @@ body.vmodal-open{overflow:hidden}
           <li>T. <a href="tel:0519211010">051-921-1010</a></li>
           <li>F. 051-313-8313</li>
           <li>E. <a href="mailto:mptour10@hanmail.net">mptour10@hanmail.net</a></li>
+          <li>B. <a href="https://blog.naver.com/mptour-10" target="_blank" rel="noopener noreferrer">네이버 블로그 (현장 소식) ↗</a></li>
         </ul>
       </div>
     </div>
